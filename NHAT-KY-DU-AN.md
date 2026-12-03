@@ -15,7 +15,12 @@ Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc cò
 - Dựng sẵn trang "Chuyện của Kỹ" (nhánh `trang-ca-nhan-tranthiky`, thư mục gốc là trang): đủ 171 bài, các mục cá nhân, bài hát, khối dẫn sang bepcoky.com.
 - Danh sách chuyển/giữ: `tach-trang/danh-sach-chuyen-giu.md` trong thư mục dự án.
 
-**Việc còn dở:**
+**Cập nhật cuối phiên 03/12/2026:**
+- Anh Dũng tạo kho `tranthiky/tranthiky.github.io` (tài khoản tranthiky vẫn còn, chỉ kho cũ đã chuyển sang bepcoky), mời `nguyenducdungvn` cộng tác. Claude đẩy trang Chuyện của Kỹ lên nhánh `main`; anh bật Pages → https://tranthiky.github.io/
+- DNS Cloudflare: CNAME `www` của bepcoky.com đổi sang `bepcoky.github.io`.
+- Anh duyệt, gộp PR #1 lên trang thật.
+
+**Việc còn dở (cũ):**
 - Anh Dũng duyệt danh sách và PR rồi mới gộp vào `main`. Chỉ gộp khi trang Chuyện của Kỹ đã chạy, để bài cá nhân không "mất chỗ".
 - Chọn nơi đặt trang cá nhân (tạo tài khoản `tranthiky` hay kho mới dưới `bepcoky`), rồi đẩy nhánh `trang-ca-nhan-tranthiky` vào đó và bật GitHub Pages.
 - Sau khi trang riêng chạy ổn: dọn ảnh trong `img/` chỉ còn bài cá nhân dùng.
