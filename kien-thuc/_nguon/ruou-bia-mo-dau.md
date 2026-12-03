@@ -15,7 +15,7 @@ Nhà em cùng nhau đọc mấy cuốn sách dày cộp về whisky với rượ
 
 ## Vì sao một người không thích rượu lại đi tìm hiểu rượu?
 
-- **Vì làm hàng thì phải hiểu hàng.** Bếp Cô Kỹ là đại lý tỏi đen SNG ở Hải Phòng, sớm muộn gì cũng có bác hỏi sang chuyện rượu ngâm, rượu tây, rượu vang biếu Tết. Em không muốn trả lời kiểu “em nghe người ta bảo”.
+- **Vì làm hàng thì phải hiểu hàng.** Bếp Cô Kỹ là đại lý tỏi đen SNG, sớm muộn gì cũng có bác hỏi sang chuyện rượu ngâm, rượu tây, rượu vang biếu Tết. Em không muốn trả lời kiểu “em nghe người ta bảo”.
 - **Vì hiểu rồi mới uống ít đi được.** Người biết thưởng thức là người rót một chút, ngửi, nhấp, ngồi nói chuyện cả buổi – chứ không phải người “trăm phần trăm” cho đến lúc gục.
 - **Vì quà biếu.** Tết nhất ai cũng có lúc phải chọn chai rượu biếu bố, biếu sếp. Đọc được cái nhãn, biết chai nào là chai nào thì đỡ bị “chém”, đỡ mua nhầm.
 

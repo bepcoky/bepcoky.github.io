@@ -27,7 +27,7 @@ window.KIEN_THUC = [
 },
 {
 "slug": "whisky-la-gi",
-"tieu_de": "Whisky là gì? Bài tổng quan cho người chưa biết gì, như em",
+"tieu_de": "Whisky là gì? Bài tổng quan cho người mới bắt đầu",
 "muc": "ruou-bia",
 "anh": "whisky-ban-do.svg",
 "tom_tat": "Whisky là rượu mạnh chưng cất từ ngũ cốc rồi ủ trong thùng gỗ. Single malt, blended, bourbon, rye khác nhau thế nào; vì sao có chai viết whisky, có chai viết whiskey.",
