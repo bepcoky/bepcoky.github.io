@@ -63,8 +63,8 @@ window.LOI_CHAO = {
   /* ngày dương lịch đặc biệt: 'ngày/tháng' */
   duong: {
     '1/1': 'Chúc mừng năm mới dương lịch! Chúc các bác một năm khỏe mạnh, bếp lúc nào cũng đỏ lửa.',
-    '14/2': 'Lễ tình nhân rồi đấy các vợ, nấu một món ông chủ thích là ngọt hơn cả sô-cô-la 😜',
-    '8/3': 'Chúc mừng ngày 8/3! Hôm nay chị em nghỉ tay, để các ông chủ vào bếp một hôm nhé 😂',
+    '14/2': 'Lễ tình nhân rồi các bác ơi, nấu một món người thương thích là ngọt hơn cả sô-cô-la 😜',
+    '8/3': 'Chúc mừng ngày 8/3! Hôm nay chị em nghỉ tay, để các anh vào bếp một hôm nhé 😂',
     '30/4': 'Mừng ngày thống nhất đất nước! Nghỉ lễ đi chơi vui, về nhớ lên đơn với em nha.',
     '1/5': 'Ngày Quốc tế Lao động – chúc các bác người lao động nghỉ ngơi thật đã!',
     '1/6': 'Ngày Thiếu nhi! Hôm nay nhà nào cũng nấu món các bạn nhỏ thích nhất nhé.',
@@ -113,7 +113,6 @@ window.LOI_CHAO = {
     'Bất kể ở đâu, nếu lên đường ngay được là em sẵn sàng đi giao cho khách.',
     'Mỗi người sinh ra mang theo nhân quả khác nhau – cứ gieo điều tốt các bác ạ.',
     'Khi ta yêu cuộc sống bằng tất cả chân thành, nỗi buồn rồi cũng hóa màu hy vọng.',
-    'Ở bên anh em không cần phải nhớn – ông chủ nhà em bảo thế 😜',
     'Sở trường em ít mà sở đoản em nhiều, nhưng nấu ăn thì em chịu khó lắm.',
     'Cơm nóng xới vội, chan đầy yêu thương – món ngon bình dị, ấm lòng người xa.',
     'Bếp sạch thì nhà khỏe, nhà khỏe thì mình mới vui mà nấu tiếp.'

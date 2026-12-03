@@ -1,6 +1,8 @@
 # Bếp Cô Kỹ – bepcoky.com
 
-Trang của Trần Thị Kỹ (Cô Kỹ), nội trợ ở Hải Phòng: món nhà làm, chuyện bếp, chuyện nhà và các góc học cùng chị em.
+Trang **bán hàng và kiến thức** của Trần Thị Kỹ (Cô Kỹ), Hải Phòng: gian hàng món nhà làm (đặt qua Zalo), nhật ký bếp/bán hàng, kho kiến thức bếp, làm đẹp từ gốc, kiểm chứng thông tin và các góc học cùng chị em.
+
+> **Từ 03/12/2026:** mọi bài cá nhân (chồng con, nội ngoại, nhà & vườn, sống khỏe, đi đây đó, bài hát về em, những điều em tin) chuyển sang trang riêng **Chuyện của Kỹ** (tranthiky.github.io). Ở đây không thêm bài cá nhân nữa. Xem `NHAT-KY-DU-AN.md`.
 
 - Địa chỉ chính: https://bepcoky.com (tệp `CNAME`)
 - Quy tắc viết và làm trang: xem `_QUY-TAC.md`
@@ -9,7 +11,7 @@ Trang của Trần Thị Kỹ (Cô Kỹ), nội trợ ở Hải Phòng: món nh�
 | Tệp | Dùng để |
 |---|---|
 | `index.html` | Trang chủ (một trang, có các mục theo `#`) |
-| `bai-viet.js` | Kho bài Nhật ký bếp – thêm bài chỉ cần sửa tệp này |
+| `bai-viet.js` | Kho bài Nhật ký bếp – **chỉ** `muc` `bep` hoặc `ban` (trang tự lọc bỏ mục khác) |
 | `gioi-thieu.js` | Đồ Cô Kỹ dùng & bài giới thiệu, link tiếp thị Shopee |
 | `img/` | Ảnh (tên không dấu); `img/og/` ảnh chia sẻ 1200×630 |
 | `manifest.webmanifest` | Cho phép cài trang lên điện thoại |
@@ -20,7 +22,7 @@ Trang của Trần Thị Kỹ (Cô Kỹ), nội trợ ở Hải Phòng: món nh�
 1. Mở tệp `bai-viet.js` → bấm biểu tượng cây bút (Edit).
 2. Chép một khối `{ ... },` có sẵn, dán lên đầu danh sách, sửa:
    - `ngay`: ngày đăng gốc trên Facebook, dạng `"2023-05-14"`
-   - `muc`: `bep` · `ban` · `nha` · `noingoai` · `vuon` · `khoe` · `di`
+   - `muc`: `bep` (chuyện bếp) · `ban` (bếp bán). Bài chuyện nhà, nội ngoại, vườn, sức khỏe, đi chơi → đăng ở trang Chuyện của Kỹ.
    - `tieuDe`, `noiDung` (đặt giữa hai dấu `` ` ``), `anh` (tên ảnh đã tải vào `img/`)
 3. Bấm **Commit changes**. Khoảng 1–2 phút sau trang tự cập nhật.
 
@@ -44,9 +46,9 @@ Nguồn từng bài ở `kiem-chung/_nguon/<slug>.md` (phần đầu `tieu_de`, 
 - Lời chào trang chủ: thêm câu trong `loi-chao.js`. Lịch âm – tuần trăng: `lich.js`.
 - Bộ đếm: Worker `bep-dem` (https://bep-dem.nddzungx.workers.dev, D1 `bep-dem`) đã chạy từ 26/11/2026; địa chỉ ở `cau-hinh.js`. Hướng dẫn dựng lại: `_dem/HUONG-DAN.md`.
 
-## Bài hát về em, nhánh đồ vật, lịch đầu trang (26/11/2026)
-- Bài hát: thêm/sửa trong `bai-hat.js` (mã video YouTube + tên + nhóm). Video chỉ tải khi người xem bấm.
-- Bấm đồ vật trong căn bếp → các nhánh tỏa ra: sửa danh sách `NHANH` trong `menu-do-vat.js` (nhánh đầu là “Vào góc…”, nhánh `#bai-hat:<mã>` mở và phát bài hát).
+## Nhánh đồ vật, lịch đầu trang (26/11/2026, sửa 03/12/2026)
+- Bài hát về em đã chuyển sang trang Chuyện của Kỹ (`bai-hat.js` không còn ở đây).
+- Bấm đồ vật trong căn bếp → các nhánh tỏa ra: sửa danh sách `NHANH` trong `menu-do-vat.js` (nhánh đầu là “Vào góc…”). Từ 03/12/2026: trầu không → Kiến thức, khung ảnh → Về Bếp, nón lá → Làm đẹp, mâm cơm → Hôm nay ăn gì, ấm trà + hộp thuốc → Kiểm chứng thông tin.
 - Lịch dương/âm, tuần trăng, lượt ghé: dòng chữ bên phải tiêu đề (`#today` trong `index.html`).
 
 ## Mời trà sữa và ảnh (cập nhật 26/11/2026)
