@@ -2,6 +2,14 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 03/12/2026 (khuya) – Đưa giọng mới lên trang thật, viết lại nhật ký bếp
+
+**Quyết định (anh Dũng):** đồng ý đưa lên trang thật; nhật ký bếp cũng viết lại theo giọng mới; giữ tên tập YouTube 04/12 "Em là Kỹ – người đứng bếp".
+
+**Đã làm:** gộp PR #2 (giọng văn, dọn ảnh, bài methanol). Nhánh `nhat-ky-giong-moi`: viết lại 71/82 bài trong `bai-viet.js` (11 bài ngắn đã hợp giọng giữ nguyên), đổi 14 tiêu đề; giữ ngày, ảnh, giá, lịch Tết; bỏ chồng con ("Cụ Chí", "con zai", "các đại ca"), em dâu, bố mẹ, nội ngoại, tự giễu (chân ngắn, sở đoản, giảm cân, "10 người chỉ cần 4–5 người tin"), câu thô ("ib vùng kín"). Mẻ kim chi mặn: nói thẳng và nhận xử lý. `giong-van.md` mục 7 cập nhật. `sw.js` phiên bản 2026-12-03b, `index.html` đổi `?v=` của bai-viet.js. Lời Facebook gốc còn trong lịch sử git.
+
+**Còn dở:** ảnh og `img/og/bepcoky.jpg` có thể còn chữ cũ; Worker `ngung_don` (tùy anh).
+
 ## 03/12/2026 (tối) – Dọn kho, giọng văn mới, bài methanol
 
 **Quyết định mới (anh Dũng):** giọng bepcoky.com là người phụ nữ chu đáo, độc lập, tự tin, pha chút hài hước; bỏ con sen, bỏ giới thiệu kiểu quê quán Hải Phòng; giữ cách gọi chung (các bác, các mom, quý zị). Giọng đời tư chỉ ở Chuyện của Kỹ. Chi tiết: `giong-van.md`.
