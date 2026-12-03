@@ -2,6 +2,18 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 03/12/2026 (tối) – Dọn kho, giọng văn mới, bài methanol
+
+**Quyết định mới (anh Dũng):** giọng bepcoky.com là người phụ nữ chu đáo, độc lập, tự tin, pha chút hài hước; bỏ con sen, bỏ giới thiệu kiểu quê quán Hải Phòng; giữ cách gọi chung (các bác, các mom, quý zị). Giọng đời tư chỉ ở Chuyện của Kỹ. Chi tiết: `giong-van.md`.
+
+**Đã làm (nhánh `giong-van-moi`):**
+- Xóa 169 ảnh `img/fb/` chỉ dùng cho bài đã chuyển (đã kiểm: đủ ở kho tranthiky).
+- `giong-van.md` mới. Viết lại chữ trang chủ (Về Bếp, gian hàng, Em làm thế nào, Cùng Cô Kỹ, hướng dẫn, chân trang, mô tả), `loi-chao.js`, `youtube/index.html` (tên tập 04/12 đổi thành "Em là Kỹ – người đứng bếp"), `manifest`, `tu-vung.js` (1 câu), `_cong-cu/logo/og.html` (chữ mẫu ảnh chia sẻ, ảnh og cũ chưa vẽ lại).
+- Bài kiến thức sửa giọng: whisky-la-gi (tiêu đề), nha-dam, kim-chi, ruou-bia-mo-dau, thuong-thuc-whisky; kiểm chứng: manhae, hướng dẫn mua. Dựng lại kien-thuc và kiem-chung.
+- Bài mới `kien-thuc/ruou-methanol` (chuyên mục Rượu – bia) + hình `img/kien-thuc/ruou-methanol.svg`.
+
+**Còn dở:** Nhật ký bếp (`bai-viet.js`) giữ nguyên lời Facebook gốc, chưa viết lại; ảnh og `img/og/bepcoky.jpg` có thể còn chữ cũ.
+
 ## 03/12/2026 – Tách nội dung cá nhân sang trang riêng
 
 **Quyết định mới (anh Dũng):** bepcoky.com chỉ còn bán hàng và kiến thức chia sẻ. Toàn bộ bài cá nhân (chồng con, nội ngoại, nhà & vườn, sống khỏe, đi đây đó, bài hát về em, những điều em tin) chuyển sang trang riêng của Cô Kỹ, dự kiến tranthiky.github.io. Kế hoạch "3 chế độ giao diện" trong hướng dẫn dự án cũ không làm nữa.
