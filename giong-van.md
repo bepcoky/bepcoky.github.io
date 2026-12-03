@@ -39,4 +39,4 @@ Giọng đời tư cũ (con sen – ông chủ, chồng con, Bố Mẹ, quê H�
 Tóm tắt 3 dòng → cách làm / nội dung chính → lưu ý an toàn → nguồn tham khảo. Giọng như trên; số liệu sức khỏe, an toàn thực phẩm phải có nguồn chính thống; không bịa trải nghiệm (“em nếm thấy…” chỉ khi em thật sự làm). Bài rượu bia: theo `_QUY-TAC.md` và Luật 44/2019 (không quảng cáo, không khen thương hiệu, nhắc “đã uống thì không lái xe”).
 
 ## 7. Nhật ký bếp (`bai-viet.js`)
-Là bài Facebook gốc, ghi đúng ngày đăng: **giữ nguyên lời Cô Kỹ**, không viết lại. Bài mới đưa lên bepcoky nên chọn bài hợp giọng ở đây; bài nặng chuyện riêng đăng ở Chuyện của Kỹ.
+Từ 03/12/2026 nhật ký bếp cũng viết theo giọng này (anh Dũng duyệt): giữ ngày đăng, ảnh, giá, sự kiện thật và câu cười về chuyện bếp; bỏ chồng con, tự giễu, than mệt kiểu hạ mình. Bài mới lấy từ Facebook: viết lại theo giọng này trước khi đưa lên; bản nặng chuyện riêng đăng ở Chuyện của Kỹ. Lời Facebook gốc xem lịch sử git trước ngày 03/12/2026.
