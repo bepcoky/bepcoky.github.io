@@ -6,7 +6,6 @@ anh: vo-gao.svg
 chu_thich_anh: Vo gạo nhẹ tay (hình em vẽ)
 tom_tat: Chuyện bệnh tê phù của nhà giàu Nhật thời Edo, giải Nobel 1929 và lý do các cụ chỉ dặn khuấy nước một hai lần cho trôi bụi.
 ngay: 2026-11-26
-link:
 tham_khao: Ý tưởng từ bài chia sẻ của anh Dinh Phong Nguyen (facebook.com/aaron.amrak); giải Nobel Y học 1929 (Christiaan Eijkman); lịch sử bệnh beriberi trong hải quân Nhật (Takaki Kanehiro).
 ---
 Trên mạng đang có mấy cái clip “giặt gạo”: bóp, chà, kì cọ hạt gạo như giặt áo, thay nước năm sáu lần cho trong veo. Xem mà ngớ người các bác ạ 🤨 Ông bà mình ngày xưa đâu có dạy thế. Các cụ chỉ dặn: đổ nước vào khuấy một hai lần cho trôi bụi, trôi trấu là được, **đừng bóp chà**, kẻo mất hết chất.

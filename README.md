@@ -12,7 +12,7 @@ Trang **bán hàng và kiến thức** của Trần Thị Kỹ (Cô Kỹ), Hải
 |---|---|
 | `index.html` | Trang chủ (một trang, có các mục theo `#`) |
 | `bai-viet.js` | Kho bài Nhật ký bếp – **chỉ** `muc` `bep` hoặc `ban` (trang tự lọc bỏ mục khác) |
-| `gioi-thieu.js` | Đồ Cô Kỹ dùng & bài giới thiệu, link tiếp thị Shopee |
+| `gioi-thieu.js` | Đồ Cô Kỹ dùng (không gắn link mua hàng) |
 | `img/` | Ảnh (tên không dấu); `img/og/` ảnh chia sẻ 1200×630 |
 | `manifest.webmanifest` | Cho phép cài trang lên điện thoại |
 | `sitemap.xml`, `robots.txt` | Cho Google |
@@ -42,7 +42,6 @@ Nguồn từng bài ở `kiem-chung/_nguon/<slug>.md` (phần đầu `tieu_de`, 
 - Bài viết: `kien-thuc/_nguon/<tên-bài>.md` (đầu tệp có khối `---` ghi tiêu đề, chuyên mục, ảnh, tóm tắt, link). Ảnh để trong `img/kien-thuc/`.
 - Dựng trang: `pip install markdown` rồi `python3 _cong-cu/dung_kien_thuc.py` → sinh `kien-thuc/*.html`, `kien-thuc.js`, thêm dòng `sitemap.xml`.
 - Chuyên mục: sửa danh sách `MUC` trong `_cong-cu/dung_kien_thuc.py` (đã có sẵn Rượu – bia, Nước mắm, Gia vị ở trạng thái “sắp có”).
-- **Link Shopee:** chỉ sửa `lien-ket.js` (để `url:''` là nút tự ẩn). Không cần dựng lại trang.
 - Lời chào trang chủ: thêm câu trong `loi-chao.js`. Lịch âm – tuần trăng: `lich.js`.
 - Bộ đếm: Worker `bep-dem` (https://bep-dem.nddzungx.workers.dev, D1 `bep-dem`) đã chạy từ 26/11/2026; địa chỉ ở `cau-hinh.js`. Hướng dẫn dựng lại: `_dem/HUONG-DAN.md`.
 

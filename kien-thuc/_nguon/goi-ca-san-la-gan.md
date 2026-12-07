@@ -6,7 +6,6 @@ anh: goi-ca-vong-doi.svg
 chu_thich_anh: Vòng đời sán lá gan nhỏ: phân → nước → ốc → cá → người (hình em vẽ lại cho dễ hiểu)
 tom_tat: Sán lá gan nhỏ trong cá nước ngọt được Tổ chức Nghiên cứu Ung thư Quốc tế xếp nhóm 1 – cùng nhóm thuốc lá. Cách duy nhất chắc ăn là nấu chín.
 ngay: 2026-11-26
-link:
 tham_khao: Ý tưởng từ bài chia sẻ của anh Dinh Phong Nguyen (facebook.com/aaron.amrak); IARC Monographs Volume 100B – Biological Agents (2012).
 ---
 Em biết nhiều bác mê gỏi cá lắm, cá trắm, cá mè thái mỏng, cuốn lá sung, chấm nước sốt thính… ngon ơi là ngon. Nhưng bài này em phải viết nghiêm túc một tí, vì nó liên quan đến cái gan cái mật của cả nhà mình đấy ạ.

@@ -8,7 +8,6 @@ chu_thich_anh: Đế lưỡi dao máy xay nhựa giá rẻ: bên trái sau 1 nă
 chu_thich_anh2: Đế một máy xay nhựa tốt hơn sau khoảng 1 năm xay đồ đông lạnh vẫn ít trầy
 tom_tat: Nhựa bị bào mòn khi xay là có thật. Nhiệt, ma sát và độ cũ quan trọng hơn tên loại nhựa. Đồ nóng, đồ chua, đồ xay thì ưu tiên thủy tinh, inox, sứ.
 ngay: 2026-11-26
-link:
 tham_khao: Ý tưởng từ bài chia sẻ của anh Dinh Phong Nguyen (facebook.com/aaron.amrak); Đại học Stockholm (2014) và Yuan và cộng sự, Environment International (2017) về paraffin clo hóa từ máy xay cầm tay; Hussain và cộng sự, Đại học Nebraska–Lincoln (2023) về hộp nhựa quay lò vi sóng.
 ---
 Chị em nhìn hai cái đế lưỡi dao ở ảnh trên nhé: một cái mới tinh, một cái đã xay khoảng một năm. Chỗ nhựa quanh lưỡi bị **bào mòn, sứt xước** thấy rõ – mà phần nhựa mất đi ấy không tự biến mất đâu ạ, nó đi vào cốc sinh tố, bát cháo xay của nhà mình đấy 😔
