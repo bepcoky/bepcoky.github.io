@@ -2,11 +2,17 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 07/12/2026 (khuya) – Làm nốt việc nhỏ (PR #7)
+
+- Vẽ lại ảnh chia sẻ `img/og/bepcoky.jpg` từ `_cong-cu/logo/og.html` (bỏ "Chuyện bếp · Hải Phòng", nay "Món nhà làm · Kiến thức bếp"); mọi trang và hai công cụ dựng trỏ `bepcoky.jpg?v=2` để Facebook/Zalo lấy ảnh mới.
+- Khung `.gieo-mam` cho 2 bài Làm đẹp (`lam-dep/da-co-may-lop.html`, `vet-nam-va-lot-mat.html`, CSS ở `lam-dep/style.css`), trỏ gieomamsuckhoe.com.
+- Kiểm các nhánh cũ: không còn nhánh nào có việc chưa gộp (bai-kiem-chung, tach-noi-dung-ca-nhan đã có trên main). `sw.js` 2026-12-07e.
+
 ## ▶ BÀN GIAO – "LÀM TIẾP" (cập nhật 07/12/2026, cuối buổi)
 
 Khi anh Dũng chỉ nói "làm tiếp", làm theo thứ tự dưới đây. Mỗi việc: nhánh riêng → PR → báo anh duyệt.
 
-**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07d. Kho kiến thức có 21 bài.
+**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 21 bài.
 
 **Việc anh Dũng phải tự làm (nhắc anh đầu buổi sau):**
 1. Dán `_dem/worker.js` vào Worker `bep-dem` trên Cloudflare rồi bấm Deploy (các bước ở `_dem/HUONG-DAN.md`, mục "Nâng cấp 07/12/2026"). Chưa làm thì thanh đếm chỉ hiện nút tim, chia sẻ; số lượt xem chưa hiện. Container cloud không gọi được workers.dev: kiểm bằng trình duyệt trên máy anh.
@@ -16,7 +22,7 @@ Khi anh Dũng chỉ nói "làm tiếp", làm theo thứ tự dưới đây. Mỗ
 1. **Viết bài mở chuyên mục "Nước mắm"** (đang "Sắp có" trong kho kiến thức): độ đạm là gì, mắm truyền thống và mắm công nghiệp, đọc nhãn, chọn và cất nước mắm, muối ẩn trong nước mắm (Bs. Phúc: muối < 5 g/ngày, tính cả nước mắm – số 0032). Có khung trỏ Gieo Mầm (vì dùng Bs. Phúc). Kèm hình SVG tự vẽ và tin nhật ký dẫn sang.
 2. **Bài "Mỡ lợn hay dầu ăn: dùng thế nào cho khôn"** (chuyên mục Nguyên liệu & món), dựa Bs. Phúc số 0046, 0071 (đối chiếu sổ đính chính trong bộ tri thức), khung trỏ Gieo Mầm.
 3. **Bài mở chuyên mục "Gia vị": quế và hồi** (khớp chuỗi YouTube "Bí mật của Quế & Hồi" sau này): phân biệt, chọn, cất, lưu ý an toàn (quế cassia và coumarin).
-4. Việc nhỏ: thêm khung Gieo Mầm cho 2 bài Làm đẹp nếu anh đồng ý; vẽ lại ảnh chia sẻ `img/og/bepcoky.jpg` theo giọng mới; Worker `ngung_don` (Bếp nghỉ thì ngừng nhận đơn) nếu anh còn muốn.
+4. Việc nhỏ còn lại: Worker `ngung_don` (Bếp nghỉ thì ngừng nhận đơn hẳn) – chỉ làm nếu anh còn muốn, cần anh deploy lại Worker `bep-trang-thai`. (Khung Gieo Mầm cho 2 bài Làm đẹp và ảnh chia sẻ mới đã xong 07/12, PR #7.)
 
 **Quy tắc viết bài đang áp dụng:** khung tóm tắt 3 dòng – cách làm – lưu ý an toàn – nguồn; giọng `giong-van.md` (chu đáo, độc lập, tự tin, hài hước nhẹ; không chồng con, không "con sen/ông chủ"); không affiliate; bài dựa Bs. Phúc hoặc về sức khỏe có khung `.gieo-mam` (mục 8 `giong-van.md`); tra Bs. Phúc ở `/mnt/project-files/knowledge/` (rg từ khóa, đừng đọc cả tệp) và sổ đính chính; viết bài bằng `kien-thuc/_nguon/<slug>.md` rồi chạy `python3 _cong-cu/dung_kien_thuc.py` (tự gắn thanh 👁 ♥ chia sẻ); tăng `PHIEN_BAN` trong `sw.js` và `?v=` của tệp js đã đổi.
 
