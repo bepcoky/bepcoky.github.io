@@ -12,6 +12,8 @@ Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc cò
 - Bài mới `kien-thuc/com-nguoi-qua-dem` (An toàn thực phẩm, khung tóm tắt 3 dòng – cách làm – lưu ý an toàn – nguồn: Food Standards Scotland, UF/IFAS EDIS FS269) + hình `img/kien-thuc/com-nguoi-qua-dem.svg`; bài nhật ký 07/12 dẫn sang. Dựng lại kien-thuc, sitemap.
 - `sw.js` phiên bản 2026-12-07a; `?v=` mới cho bai-viet.js, gioi-thieu.js, kien-thuc.js.
 
+- Bổ sung (anh Dũng yêu cầu, giữ câu "chảo thép, chảo gang dày"): bài `kien-thuc/chon-va-nau-trung` (Nguyên liệu & món) – chọn trứng, cất trứng, xếp hạng cách nấu, 3 món chín vừa, ăn bao nhiêu, lưu ý an toàn; tham khảo Bs. Trần Văn Phúc số 0039, 0042, 0056 (không có đính chính về trứng), FDA, Evenepoel 1998. Hình `img/kien-thuc/nau-trung-cach-nao-bo.svg`, bài nhật ký 07/12 dẫn sang. `sw.js` 2026-12-07b.
+
 **Còn dở:** khi có video YouTube, thêm lại lịch/video vào `youtube/index.html`; ảnh og `img/og/bepcoky.jpg` có thể còn chữ cũ; Worker `ngung_don` (tùy anh).
 
 ## 03/12/2026 (khuya) – Đưa giọng mới lên trang thật, viết lại nhật ký bếp

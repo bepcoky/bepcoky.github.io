@@ -20,6 +20,14 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-07", muc:"bep", tieuDe:"Quả trứng: chọn quả nào tươi, nấu kiểu nào bổ nhất?", anh:["kien-thuc/nau-trung-cach-nao-bo.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/chon-va-nau-trung.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Trứng gà ta có bổ hơn trứng công nghiệp? Lòng đỏ đỏ au có tốt hơn? Ăn sống mới "giữ chất"?
+
+Em gom bài giảng của Bác sĩ Trần Văn Phúc với tài liệu y khoa thành một bài: chọn trứng bằng mắt, tay và một bát nước; xếp hạng cách nấu từ bổ nhất đến nên tránh; ba món trứng chín vừa ngon mà bổ.
+
+Bật mí trước một câu: trứng nấu chín được hấp thu khoảng 91% lượng đạm, trứng sống chỉ khoảng một nửa. Ăn sống cho bổ là... phí của đấy các bác 😜`},
+
 {ngay:"2026-12-07", muc:"bep", tieuDe:"Cơm nguội để qua đêm đem rang: rang thật nóng vẫn chưa chắc an toàn", anh:["kien-thuc/com-nguoi-qua-dem.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/com-nguoi-qua-dem.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`"Cơm để qua đêm thì cứ rang thật nóng là sạch" – câu này đúng một nửa thôi các bác ạ.

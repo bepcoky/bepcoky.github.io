@@ -10,6 +10,14 @@ window.KIEN_THUC = [
 "ngay": "2026-12-07"
 },
 {
+"slug": "chon-va-nau-trung",
+"tieu_de": "Quả trứng: chọn quả nào tươi, nấu kiểu nào bổ nhất – luộc, hấp, rán hay ăn lòng đào?",
+"muc": "nguyen-lieu",
+"anh": "nau-trung-cach-nao-bo.svg",
+"tom_tat": "Trứng tươi thì vỏ ráp, thả nước nằm ngang dưới đáy. Bổ nhất là luộc, hấp, chần chín vừa; trứng sống đạm hấp thu kém hẳn. Không có loại trứng “thần kỳ”.",
+"ngay": "2026-12-07"
+},
+{
 "slug": "ruou-methanol",
 "tieu_de": "Rượu không nhãn và methanol: không ngửi, không nếm ra được – chỉ chọn đúng mới tránh được",
 "muc": "ruou-bia",
