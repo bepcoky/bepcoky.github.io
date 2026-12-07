@@ -2,6 +2,14 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "com-nguoi-qua-dem",
+"tieu_de": "Cơm nguội để qua đêm đem rang: vì sao “rang thật nóng” vẫn không cứu được, và cất cơm thế nào cho đúng",
+"muc": "an-toan",
+"anh": "com-nguoi-qua-dem.svg",
+"tom_tat": "Thủ phạm là vi khuẩn Bacillus cereus: bào tử sống qua nồi cơm, độc tố chịu nhiệt nên rang lại không phá được. Cất đúng thì cơm nguội vẫn rang ngon, ăn yên tâm.",
+"ngay": "2026-12-07"
+},
+{
 "slug": "ruou-methanol",
 "tieu_de": "Rượu không nhãn và methanol: không ngửi, không nếm ra được – chỉ chọn đúng mới tránh được",
 "muc": "ruou-bia",

@@ -2,6 +2,18 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 07/12/2026 – Gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội
+
+**Quyết định mới (anh Dũng):** bỏ hẳn tiếp thị liên kết (affiliate) trên bepcoky.com; tạm bỏ lịch đăng kênh YouTube vì chưa có clip, khi có video anh sẽ báo lại.
+
+**Đã làm (nhánh `go-affiliate-lich-youtube`):**
+- Affiliate: xóa `lien-ket.js` (7 link s.shopee.vn + 1 link tìm kiếm Shopee) và mọi khung "🛒 tham khảo ở Shopee" trong 5 bài kiến thức (ốc bươu nhồi, phễu chóp nón, miếng rửa chén, chảo lồi giữa, tạp dề); bỏ trường `link:` trong `kien-thuc/_nguon/*.md`; sửa câu dẫn tới nút mua trong 4 bài. `_cong-cu/dung_kien_thuc.py` và `kien-thuc.css` không còn khung mua. Trang chủ: bỏ tab "Em giới thiệu" (lời công bố hoa hồng Shopee, nút "Xem trên Shopee"), bỏ dòng "Liên kết tiếp thị" ở Miễn trừ, CSS `.aff/.reviews/.rv`; tab "Đồ em dùng" giữ, hộp đọc bài không còn nút link. `gioi-thieu.js` bỏ trường link, sửa câu "pizza cho con". `README.md`, `_QUY-TAC.md` ghi quy tắc không làm affiliate.
+- YouTube: `youtube/index.html` bỏ "Mỗi tuần lên sóng 4 buổi", "Tuần đầu ra mắt", khung trailer; thay bằng "Video đầu tiên đang được chuẩn bị"; giữ nút Đăng ký, logo, kênh cùng nhà. Ảnh `img/youtube-bang.webp` xóa dòng lịch; `img/youtube-bepcoky-01.webp` đổi "Trailer 01/12" → "Video sắp lên" (nguồn `_cong-cu/logo/the-youtube.html`). Trang chủ: khối YouTube nổi bật và mục hướng dẫn bỏ lịch/ngày trailer; bài nhật ký 28/11 bỏ lịch; bài "rãnh trên lưỡi dao" bỏ hẹn video 02/12.
+- Bài mới `kien-thuc/com-nguoi-qua-dem` (An toàn thực phẩm, khung tóm tắt 3 dòng – cách làm – lưu ý an toàn – nguồn: Food Standards Scotland, UF/IFAS EDIS FS269) + hình `img/kien-thuc/com-nguoi-qua-dem.svg`; bài nhật ký 07/12 dẫn sang. Dựng lại kien-thuc, sitemap.
+- `sw.js` phiên bản 2026-12-07a; `?v=` mới cho bai-viet.js, gioi-thieu.js, kien-thuc.js.
+
+**Còn dở:** khi có video YouTube, thêm lại lịch/video vào `youtube/index.html`; ảnh og `img/og/bepcoky.jpg` có thể còn chữ cũ; Worker `ngung_don` (tùy anh).
+
 ## 03/12/2026 (khuya) – Đưa giọng mới lên trang thật, viết lại nhật ký bếp
 
 **Quyết định (anh Dũng):** đồng ý đưa lên trang thật; nhật ký bếp cũng viết lại theo giọng mới; giữ tên tập YouTube 04/12 "Em là Kỹ – người đứng bếp".

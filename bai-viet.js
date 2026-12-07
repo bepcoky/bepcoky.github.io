@@ -20,19 +20,21 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-07", muc:"bep", tieuDe:"Cơm nguội để qua đêm đem rang: rang thật nóng vẫn chưa chắc an toàn", anh:["kien-thuc/com-nguoi-qua-dem.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/com-nguoi-qua-dem.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`"Cơm để qua đêm thì cứ rang thật nóng là sạch" – câu này đúng một nửa thôi các bác ạ.
+
+Vi khuẩn trong cơm nguội thì nấu nóng là chết, nhưng độc tố nó tiết ra lúc cơm nằm trên bàn lại chịu được tới 121°C, chảo rang nhà mình không phá nổi.
+
+Em viết hẳn một bài: vì sao lại thế, và 4 bước cất cơm thừa cho đúng – nguội trong 1 giờ, vào tủ lạnh, ăn trong 24 giờ, hâm một lần. Cất đúng thì cơm rang còn tơi và ngon hơn nữa 😜`},
+
 {ngay:"2026-11-28", muc:"bep", tieuDe:"Bếp Cô Kỹ có kênh YouTube rồi các bác ơi!", anh:["youtube-bepcoky-01.webp"], nguon:"Bếp Cô Kỹ",
 link:{href:"youtube/", chu:"▶ Đọc bài và bấm Đăng ký kênh"},
 noiDung:`Các bác ơi, Bếp Cô Kỹ mở kênh YouTube rồi ạ: Bếp Cô Kỹ – @bepcoky 🥰
 
 Chọn đúng · Nấu lành · Khỏe đẹp cả nhà. Kênh Gieo Mầm Sức Khỏe "gieo" hiểu biết về sức khỏe, còn em xin phần "chăm, nuôi lớn" hiểu biết ấy ngay trong căn bếp: đi chợ chọn đúng, soi nhãn, nấu và bảo quản cho lành để cả nhà khỏe từ trong, đẹp ra ngoài.
 
-Mỗi tuần em lên sóng 4 buổi:
-- Thứ Hai – Nấu lành: món nhà làm và vì sao em làm thế
-- Thứ Tư – Chọn đúng: đi chợ, soi nhãn, giải oan đồ bếp
-- Thứ Sáu – Mâm cơm cả nhà: món quê, bữa cơm nhà
-- Chủ nhật – Bí mật của…: chuyện đằng sau một gia vị
-
-01/12 em ra mắt trailer "Em là Kỹ – chào các bác". Các bác bấm Đăng ký kênh và bật chuông giúp em nhé, em cảm ơn nhiều ạ!
+Em đang quay và dựng những video đầu tiên, có video là em báo ngay ở đây. Các bác bấm Đăng ký kênh và bật chuông trước giúp em nhé, em cảm ơn nhiều ạ!
 
 Các bác muốn em làm video món gì, soi nhãn gì, để lại lời nhắn cho em nhé.`},
 

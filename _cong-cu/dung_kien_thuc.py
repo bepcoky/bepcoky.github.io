@@ -9,8 +9,8 @@ Chạy:   python3 _cong-cu/dung_kien_thuc.py      (cần: pip install markdown)
 Khối đầu bài:
   slug, tieu_de, muc (dung-cu | an-toan | nguyen-lieu | ruou-bia | nuoc-mam | gia-vi),
   anh, chu_thich_anh, anh2, chu_thich_anh2 (ảnh để trong img/kien-thuc/),
-  tom_tat, ngay (YYYY-MM-DD), link (khóa trong lien-ket.js, cách nhau dấu phẩy), tham_khao.
-Trong thân bài, chỗ ghi {{mua}} là nơi hiện nút Shopee (không ghi thì nút ở cuối bài).
+  tom_tat, ngay (YYYY-MM-DD), tham_khao.
+Từ 07/12/2026 trang không đặt link tiếp thị liên kết (affiliate) nữa: không có khung mua hàng.
 Thêm chuyên mục mới: thêm một dòng vào MUC bên dưới.
 """
 import glob, html, json, os, re, unicodedata
@@ -44,7 +44,6 @@ def doc(p):
             ra.append('')
         ra.append(l)
     meta['than'] = '\n'.join(ra)
-    meta['links'] = [x.strip() for x in meta.get('link', '').split(',') if x.strip()]
     return meta
 
 
@@ -87,7 +86,6 @@ def khung(tieu_de, mo_ta, url, anh_og, than, ve='../'):
 {than}
 </main>
 <footer><div class="wrap"><small>© 2026 Trần Thị Kỹ · bepcoky.com · <a href="{ve}#mien-tru">Miễn trừ trách nhiệm</a> · Zalo <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a> · <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook Trần Thị Kỹ</a></small></div></footer>
-<script src="{ve}lien-ket.js"></script>
 <script src="{ve}giao-dien.js"></script>
 </body>
 </html>
@@ -104,8 +102,7 @@ def dung():
                  key=lambda b: (b['ngay'], b['slug']), reverse=True)
     for b in bai:
         than = markdown.markdown(b['than'], extensions=['sane_lists'])
-        mua = f'<div class="mua" data-links="{e(",".join(b["links"]))}" hidden></div>' if b['links'] else ''
-        than = than.replace('<p>{{mua}}</p>', mua) if '{{mua}}' in than else than + mua
+        than = than.replace('<p>{{mua}}</p>', '')
         # chèn ảnh thứ hai sau đoạn mở đầu
         if b.get('anh2'):
             than = than.replace('</p>', '</p>' + hinh(b['anh2'], b.get('chu_thich_anh2', '')), 1)
