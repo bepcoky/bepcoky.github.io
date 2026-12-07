@@ -122,7 +122,7 @@ def dung():
 {f'<div class="more"><h2>Cùng chuyên mục</h2><ul>{khac}</ul></div>' if khac else ''}
 <div class="cta"><a class="btn" href="./">Xem mọi bài kiến thức</a><a class="btn ghost" href="../#dat-hang">Đặt món Cô Kỹ làm</a></div>
 </article>'''
-        anh_og = 'img/kien-thuc/' + b['anh'] if b.get('anh', '').endswith('.jpg') else 'img/og/bepcoky.jpg'
+        anh_og = 'img/kien-thuc/' + b['anh'] if b.get('anh', '').endswith('.jpg') else 'img/og/bepcoky.jpg?v=2'
         open(os.path.join(GOC, 'kien-thuc', b['slug'] + '.html'), 'w', encoding='utf-8').write(
             khung(b['tieu_de'], b['tom_tat'], f'kien-thuc/{b["slug"]}.html', anh_og, noi))
 
@@ -142,7 +142,7 @@ def dung():
 <nav class="chips" aria-label="Chuyên mục">{chips}</nav>
 {''.join(the)}'''
     open(os.path.join(GOC, 'kien-thuc', 'index.html'), 'w', encoding='utf-8').write(
-        khung('Kiến thức bếp', 'Kiến thức bếp nhà kể theo giọng Cô Kỹ: dụng cụ, an toàn thực phẩm, nguyên liệu, rượu bia, nước mắm, gia vị.', 'kien-thuc/', 'img/og/bepcoky.jpg', noi))
+        khung('Kiến thức bếp', 'Kiến thức bếp nhà kể theo giọng Cô Kỹ: dụng cụ, an toàn thực phẩm, nguyên liệu, rượu bia, nước mắm, gia vị.', 'kien-thuc/', 'img/og/bepcoky.jpg?v=2', noi))
 
     # dữ liệu cho trang chủ
     ds = [{k: b.get(k, '') for k in ('slug', 'tieu_de', 'muc', 'anh', 'tom_tat', 'ngay')} for b in bai]
