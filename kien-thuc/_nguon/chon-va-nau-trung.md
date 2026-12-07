@@ -86,3 +86,5 @@ Xếp hạng em gom lại (xem hình đầu bài):
 - Bị **dị ứng trứng** thì tránh hẳn, kể cả bánh, mayonnaise, đồ chiên tẩm bột có trứng.
 
 Quả trứng vài nghìn đồng mà đủ đạm, đủ chất – “giàu ăn yến, nghèo ăn trứng” là vậy. Chọn đúng quả tươi, nấu chín vừa, thế là cả nhà khỏe mà túi tiền vẫn nhẹ nhàng các mom ạ 🥰
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Bài này em dựa trên ba buổi giảng của Bác sĩ Trần Văn Phúc về quả trứng (số 0039, 0042, 0056). Các bác muốn xem kỹ hơn thì sang trang <a href="https://gieomamsuckhoe.com/mam-hieu/#tra-cuu" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> – nơi tra cứu các buổi phát sóng của bác sĩ và nhiều kiến thức sức khỏe khác nhé.</p></div>

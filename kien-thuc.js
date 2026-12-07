@@ -18,6 +18,14 @@ window.KIEN_THUC = [
 "ngay": "2026-12-07"
 },
 {
+"slug": "chon-gao",
+"tieu_de": "Các loại gạo và cách chọn gạo: hạt dài hay hạt tròn, gạo trắng hay gạo lứt, mua sao cho khỏi nhầm",
+"muc": "nguyen-lieu",
+"anh": "hat-gao-bon-lop.svg",
+"tom_tat": "Gạo lứt, gạo mầm, gạo trắng cùng từ một hạt thóc, khác nhau ở lớp cám. Gạo càng dẻo đường huyết lên càng nhanh. Không có “gạo nhựa” – mua gạo có nhãn rõ nơi sản xuất.",
+"ngay": "2026-12-07"
+},
+{
 "slug": "ruou-methanol",
 "tieu_de": "Rượu không nhãn và methanol: không ngửi, không nếm ra được – chỉ chọn đúng mới tránh được",
 "muc": "ruou-bia",

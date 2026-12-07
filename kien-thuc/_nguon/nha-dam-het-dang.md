@@ -40,3 +40,5 @@ Xong là làm được đủ món: sữa chua nha đam hạt chia như em, chè 
 Còn em thì vẫn kiểu nhà em đấy: ăn món gì là ăn liền cho chán, xong một thời gian dài mới dám ăn lại 😂😂😂
 
 *Kinh nghiệm bếp nhà, không thay tư vấn bác sĩ. Thông tin về nhựa lô hội theo NCCIH và NIEHS (Hoa Kỳ).*
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Các bác muốn tìm hiểu nhiều hơn về sức khỏe – cơ thể cần gì, vì sao lại cần – thì sang trang <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> xem nhé.</p></div>
