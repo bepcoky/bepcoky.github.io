@@ -2,6 +2,23 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 07/12/2026 (tối) – Lượt xem cộng dồn, thả tim, chia sẻ cho mọi bài
+
+**Yêu cầu (anh Dũng):** mọi bài trên trang có con mắt đếm lượt xem cộng dồn, nút thả tim và nút chia sẻ. Phần lịch YouTube vẫn để trống tới khi anh báo.
+
+**Đã làm (nhánh `dem-xem-tim-chia-se`):**
+- `bai-dem.js` (mới, dùng chung): thanh 👁 lượt xem · ♥ thả tim · Chia sẻ. Chia sẻ: điện thoại mở bảng chia sẻ của máy (có Zalo, Messenger), máy tính có menu Facebook (sharer.php) và Chép link để dán vào Zalo. Zalo không có link chia sẻ chính thức nếu không có Zalo Official Account (nút Zalo của họ bắt buộc `data-oaid`), nên không gắn nút Zalo riêng. Worker lỗi: tim vẫn bấm, nhớ trong máy, số lượt xem tạm ẩn. Số nhỏ "👁 n ♥ n" trên thẻ danh sách.
+- Gắn vào: 20 bài kiến thức + trang danh sách (`_cong-cu/dung_kien_thuc.py`, dựng lại), 9 bài kiểm chứng + thẻ ở trang chủ (`tools/kiem_chung.py`, dựng lại), 2 bài làm đẹp + mục lục `lam-dep/`, hộp đọc nhật ký bếp (`nk-<mã #bai=>`, thay nút "Chép link bài này" cũ), hộp đọc Đồ em dùng, thẻ kiến thức và thẻ nhật ký trên trang chủ.
+- `_dem/worker.js`: `/post/view` đếm cộng dồn mỗi máy mỗi bài mỗi ngày; `/post/stats` lấy số nhiều bài một lần (tối đa 100); Worker tự tạo bảng `post_marks`; cron dọn dấu "đã xem" quá 2 ngày. `/hit`, `/ping`, `/stats` giữ nguyên.
+- `sw.js` 2026-12-07c, lưu sẵn `bai-dem.js`; không lưu đệm yêu cầu workers.dev (như cũ).
+- Thử bằng trình duyệt tự động với Worker giả lập (mã thật + SQLite): xem, tim, bỏ tim, tải lại, Worker lỗi, điện thoại, chế độ tối, link `#bai=`.
+
+**Phát hiện:** Worker `bep-dem` đang chạy trên Cloudflare là bản khác bản trong kho (trang gốc trả "Bep Co Ky counter OK", `/post/stats` trả 404), nên phải dán mã mới.
+
+**Việc anh Dũng làm tay:** dán `_dem/worker.js` vào Worker bep-dem và Deploy, các bước ở `_dem/HUONG-DAN.md` mục "Nâng cấp 07/12/2026". Chưa dán thì trang vẫn chạy, chỉ chưa hiện số.
+
+**Còn dở:** khi có video YouTube, thêm lại lịch/video; ảnh og `img/og/bepcoky.jpg`; Worker `ngung_don` (tùy anh).
+
 ## 07/12/2026 – Gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội
 
 **Quyết định mới (anh Dũng):** bỏ hẳn tiếp thị liên kết (affiliate) trên bepcoky.com; tạm bỏ lịch đăng kênh YouTube vì chưa có clip, khi có video anh sẽ báo lại.
