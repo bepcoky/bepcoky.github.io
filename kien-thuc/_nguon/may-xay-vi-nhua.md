@@ -54,3 +54,5 @@ Chưa có loại nào được chứng minh là ít thôi nhiễm nhất, các n
 *Lưu ý: các nghiên cứu đếm hạt bằng cách khác nhau nên con số giữa chúng không so trực tiếp với nhau được.*
 
 Mua máy xay thì chị em chịu khó bỏ thêm tí tiền cho loại tốt, cối thủy tinh hay inox, dùng lâu mà yên tâm hơn ạ 😘
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Bác sĩ Trần Văn Phúc có hai buổi về vi nhựa và cách sống chung với đồ nhựa trong nhà (số 0062, 0066). Các bác muốn xem kỹ hơn thì sang trang <a href="https://gieomamsuckhoe.com/mam-hieu/#tra-cuu" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> – nơi tra cứu các buổi phát sóng của bác sĩ và nhiều kiến thức sức khỏe khác nhé.</p></div>

@@ -49,3 +49,5 @@ Mẹo nhỏ của em: cơm định để rang thì cất tủ lạnh từ tối 
 - Ăn xong bị **nôn nhiều, tiêu chảy nhiều, dấu hiệu mất nước** (khát, tiểu ít, lả người), hoặc người bệnh là trẻ nhỏ, người già: đi khám ngay, đừng tự chữa ở nhà.
 
 Cơm rang ngon nhất là cơm nguội cất tủ lạnh, không phải cơm nguội “ngủ quên” trên bàn. Cất đúng một lần là thành nếp, các mom nhé 🥰
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Các bác muốn tìm hiểu nhiều hơn về sức khỏe – cơ thể cần gì, vì sao lại cần – thì sang trang <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> xem nhé.</p></div>

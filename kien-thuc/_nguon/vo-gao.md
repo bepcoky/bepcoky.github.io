@@ -39,3 +39,5 @@ Nói cho công bằng: phần lớn B1 đã mất từ lúc **xay xát** ở nh�
 Không đâu các mom. Nhà mình bây giờ ăn đủ thịt, đậu, rau thì hiếm ai thiếu B1 chỉ vì vo gạo. Rủi ro thật chỉ đến khi bữa ăn gần như chỉ có cơm trắng – đúng cái cảnh của nhà giàu Edo ngày xưa.
 
 Thế nhé, từ nay chị em cứ vo gạo nhẹ tay như các cụ dặn. Gạo nhà mình có phải áo đâu mà giặt 😂😂😂
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Bác sĩ Trần Văn Phúc có hẳn một buổi về vitamin B1 (số 0107) và một buổi về chọn gạo (số 0069). Các bác muốn xem kỹ hơn thì sang trang <a href="https://gieomamsuckhoe.com/mam-hieu/#tra-cuu" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> – nơi tra cứu các buổi phát sóng của bác sĩ và nhiều kiến thức sức khỏe khác nhé.</p></div>

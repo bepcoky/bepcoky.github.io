@@ -50,3 +50,5 @@ Chanh giấm làm thịt cá trắng ra, săn lại, nhìn **như chín** – nh
 - Nhà nào đã ăn gỏi cá nhiều năm thì đi **xét nghiệm phân tìm trứng sán**, đơn giản và rẻ. Bệnh chữa được bằng thuốc theo chỉ định của bác sĩ. Nhưng uống thuốc xong lại ăn gỏi tiếp thì… lại nhiễm như cũ 😔
 
 Ngon thì ngon thật, nhưng thương cái gan nhà mình thì mình chuyển sang cá hấp, cá nướng nhé các mom. Em hứa cá nướng chấm mắm gừng cũng ngon chẳng kém đâu 😘
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Các bác muốn tìm hiểu nhiều hơn về sức khỏe – cơ thể cần gì, vì sao lại cần – thì sang trang <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> xem nhé.</p></div>

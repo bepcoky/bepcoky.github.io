@@ -2,6 +2,17 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 07/12/2026 (tối) – Bài chọn gạo, trỏ sang Gieo Mầm Sức Khỏe
+
+**Quyết định mới (anh Dũng):** bài nào dựa trên Bs. Trần Văn Phúc hoặc liên quan chủ đề sức khỏe của Gieo Mầm Sức Khỏe thì trỏ sang trang đó ("muốn xem kỹ hơn / tìm hiểu nhiều hơn"). Ghi ở `giong-van.md` mục 8 và `_QUY-TAC.md`.
+
+**Đã làm (nhánh `bai-gao-gieo-mam`):**
+- Bài mới `kien-thuc/chon-gao` (Nguyên liệu & món) + hình `img/kien-thuc/hat-gao-bon-lop.svg`; nguồn Bs. Phúc 0069, 0032, 0098, 0107, 0028, đặt cạnh các điểm sổ đính chính (gạo lứt, vo gạo, giấm – B1, hạt dài/tròn). Bài nhật ký 07/12 dẫn sang.
+- Khung `.gieo-mam` (CSS trong `_cong-cu/kien-thuc.css`, `tools/kiem-chung.css`) ở cuối 10 bài: Bs. Phúc → `gieomamsuckhoe.com/mam-hieu/#tra-cuu` (chọn gạo, trứng, vo gạo, máy xay vi nhựa, rượu methanol, kiểm chứng: hướng dẫn mua, Manhaé); sức khỏe chung → `gieomamsuckhoe.com` (cơm nguội, gỏi cá, nha đam). Dựng lại kien-thuc và kiem-chung.
+- `sw.js` 2026-12-07c, `?v=` mới cho bai-viet.js, kien-thuc.js.
+
+**Lưu ý:** PR 5 (bộ đếm, nhánh `dem-xem-tim-chia-se`) cũng sửa các trang dựng sẵn; gộp PR nào sau thì chạy lại `_cong-cu/dung_kien_thuc.py` và `tools/kiem_chung.py` nếu xung đột. Chưa thêm khung cho các bài Làm đẹp (`lam-dep/`).
+
 ## 07/12/2026 – Gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội
 
 **Quyết định mới (anh Dũng):** bỏ hẳn tiếp thị liên kết (affiliate) trên bepcoky.com; tạm bỏ lịch đăng kênh YouTube vì chưa có clip, khi có video anh sẽ báo lại.

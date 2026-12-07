@@ -20,6 +20,14 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-07", muc:"bep", tieuDe:"Các loại gạo và cách chọn gạo: dẻo hay tơi, trắng hay lứt?", anh:["kien-thuc/hat-gao-bon-lop.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/chon-gao.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Gạo lứt, gạo mầm, gạo trắng hóa ra cùng từ một hạt thóc – chỉ khác nhau ở lớp cám, nơi giữ phần lớn chất xơ và vitamin B1.
+
+Bài mới của em: ba "họ" gạo dẻo – tơi, vì sao gạo càng dẻo đường huyết lên càng nhanh, 6 bước chọn gạo ở chợ, ăn gạo lứt thế nào cho vừa, và vì sao đừng tin mẹo "thử gạo nhựa".
+
+Chọn đúng hạt gạo là cả nhà được lợi cả đời các mom ạ 🥰`},
+
 {ngay:"2026-12-07", muc:"bep", tieuDe:"Quả trứng: chọn quả nào tươi, nấu kiểu nào bổ nhất?", anh:["kien-thuc/nau-trung-cach-nao-bo.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/chon-va-nau-trung.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Trứng gà ta có bổ hơn trứng công nghiệp? Lòng đỏ đỏ au có tốt hơn? Ăn sống mới "giữ chất"?
