@@ -87,6 +87,7 @@ def khung(tieu_de, mo_ta, url, anh_og, than, ve='../'):
 </main>
 <footer><div class="wrap"><small>© 2026 Trần Thị Kỹ · bepcoky.com · <a href="{ve}#mien-tru">Miễn trừ trách nhiệm</a> · Zalo <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a> · <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook Trần Thị Kỹ</a></small></div></footer>
 <script src="{ve}giao-dien.js"></script>
+<script src="{ve}bai-dem.js?v=1" defer></script>
 </body>
 </html>
 '''
@@ -113,9 +114,11 @@ def dung():
 <p class="tag">{e(TEN[b['muc']])}</p>
 <h1>{e(b['tieu_de'])}</h1>
 <p class="meta">Trần Thị Kỹ · {ngay_vn(b['ngay'])}</p>
+<div data-bai-dem="kt-{b['slug']}"></div>
 {hinh(b.get('anh'), b.get('chu_thich_anh', ''))}
 {than}
 <div class="note"><p><b>Em tham khảo:</b> {e(b.get('tham_khao', ''))}</p><p>Kinh nghiệm và kiến thức bếp nhà, em viết lại theo cách hiểu của em – không thay lời khuyên của bác sĩ, chuyên gia dinh dưỡng. Thấy chỗ nào chưa đúng, các bác nhắn em sửa nhé.</p></div>
+<div data-bai-dem="kt-{b['slug']}" data-loi="Bài có ích thì các bác thả tim, gửi cho người thân cùng đọc nhé."></div>
 {f'<div class="more"><h2>Cùng chuyên mục</h2><ul>{khac}</ul></div>' if khac else ''}
 <div class="cta"><a class="btn" href="./">Xem mọi bài kiến thức</a><a class="btn ghost" href="../#dat-hang">Đặt món Cô Kỹ làm</a></div>
 </article>'''
@@ -130,7 +133,7 @@ def dung():
         the.append(f'<section id="{k}"><h2>{ic} {e(t)}</h2><p class="lead2">{e(gt)}</p>' + (
             '<div class="cards">' + ''.join(
                 f'<a class="card" href="{x["slug"]}.html">' + (f'<img src="../img/kien-thuc/{e(x["anh"])}" alt="" loading="lazy">' if x.get('anh') else '') +
-                f'<b>{e(x["tieu_de"])}</b><span>{e(x["tom_tat"])}</span></a>' for x in ds) + '</div>'
+                f'<b>{e(x["tieu_de"])}</b><span>{e(x["tom_tat"])}</span><span data-bai-so="kt-{x["slug"]}"></span></a>' for x in ds) + '</div>'
             if ds else '<p class="soon">Em đang tìm hiểu, sắp có bài các bác nhé.</p>') + '</section>')
     chips = ''.join(f'<a href="#{k}">{ic} {e(t)}</a>' for k, t, ic, _ in MUC)
     noi = f'''<p class="crumb"><a href="../">Trang chủ</a> › Kiến thức bếp</p>
