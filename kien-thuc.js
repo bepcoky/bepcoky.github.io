@@ -10,6 +10,14 @@ window.KIEN_THUC = [
 "ngay": "2026-12-22"
 },
 {
+"slug": "pha-nuoc-cham-theo-mon",
+"tieu_de": "Pha nước chấm theo từng món: nem, bánh xèo, cá, ốc, vịt, thịt luộc – nhớ mấy con số là xong",
+"muc": "nuoc-mam",
+"anh": "nuoc-cham-ti-le.svg",
+"tom_tat": "Bát nước chấm nào cũng có bốn phần: mặn, ngọt, chua, nước. Nem, bún chả là 1 – 1 – 1 – 5; cá hấp, ốc luộc là 1 – 1 – 1 – 3. Tỏi ớt cho sau cùng, pha vừa đủ bữa.",
+"ngay": "2026-12-22"
+},
+{
 "slug": "nuoc-mam-do-dam",
 "tieu_de": "Nước mắm: độ đạm là gì, đọc nhãn thế nào, chấm bao nhiêu thì vừa",
 "muc": "nuoc-mam",
