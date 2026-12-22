@@ -50,6 +50,6 @@ Nguồn từng bài ở `kiem-chung/_nguon/<slug>.md` (phần đầu `tieu_de`, 
 - Bấm đồ vật trong căn bếp → các nhánh tỏa ra: sửa danh sách `NHANH` trong `menu-do-vat.js` (nhánh đầu là “Vào góc…”). Từ 03/12/2026: trầu không → Kiến thức, khung ảnh → Về Bếp, nón lá → Làm đẹp, mâm cơm → Hôm nay ăn gì, ấm trà + hộp thuốc → Kiểm chứng thông tin.
 - Lịch dương/âm, tuần trăng, lượt ghé: dòng chữ bên phải tiêu đề (`#today` trong `index.html`).
 
-## Mời trà sữa và ảnh (cập nhật 26/11/2026)
-- `tra-sua.js`: mục Mời trà sữa – khách chọn ly rồi bấm logo app ngân hàng, app tự mở qua link VietQR (dl.vietqr.io). Đổi tài khoản nhận ở biến `TK` đầu tệp.
+## Mời chia sẻ và ảnh (cập nhật 22/12/2026)
+- Mục mời gửi trang cho một người bạn: `#moi-chia-se` trong `index.html` (nút gửi, Facebook, chép đường dẫn). Mục mời trà sữa, `tra-sua.js` và mã QR đã gỡ hẳn ngày 22/12/2026.
 - `giao-dien.js`: ảnh hiện dần (nền màu chủ đạo trong lúc tải), bấm ảnh để xem to, mũi tên cho bộ ảnh bài viết, menu dài mờ mép. Thêm/đổi ảnh trong `img/` thì chạy `python3 _cong-cu/mau_anh.py` (thêm `--lam-net` để làm nét nhẹ ảnh mới).
