@@ -20,6 +20,18 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Ăn tiệc chuẩn hoàng gia: dao nĩa nào trước, ly nào của mình?", anh:["kien-thuc/ban-tiec-hoang-gia.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/an-tiec-chuan-hoang-gia.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Nhìn ảnh quốc yến ai cũng hoa mắt: dao nĩa một hàng, mỗi khách sáu cái ly. Vậy mà gom lại chỉ cần ba câu: dao nĩa dùng từ ngoài vào trong, bánh mì bên trái, ly bên phải.
+
+Em viết hẳn một bài: từ lúc mở khăn ăn đến lúc đứng lên, dao nĩa đặt thế nào là "em ăn xong rồi", vì sao nâng ly mà không cụng ly, và cách mang chút hoàng gia về bàn ăn nhà mình.
+
+Riêng khoản tám người đánh bóng bộ bạc suốt ba tuần thì em xin phép không học theo 😂`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Các loại rượu vang và cách thưởng thức cho đúng điệu", anh:["kien-thuc/vang-bay-kieu.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/cac-loai-ruou-vang-thuong-thuc.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Cuối năm nhà nào cũng có chai vang được biếu. Bài này em kể bảy kiểu vang hay gặp, mỗi kiểu rót ở bao nhiêu độ, cầm ly ra sao, bốn bước nhìn – ngửi – nhấp – ngẫm, và ghép vang với bánh xèo, gỏi cuốn, phở bò, bò kho.
+
+Bài để tìm hiểu, không quảng cáo cho loại rượu nào. Rót ít, nhấp chậm, đã uống thì không lái xe các bác nhé.`},
 {ngay:"2026-12-18", muc:"bep", tieuDe:"Mâm cơm giàu sắt: nấu thế nào cho sắt vào người", anh:["kien-thuc/mam-com-giau-sat.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/mam-com-giau-sat.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Em nghe lại buổi Bs. Phúc nói về sắt rồi soát lại mâm cơm nhà mình. Sắt trong thịt cá vào người dễ, sắt trong rau đậu thì kém và rất dễ bị trà, cà phê chặn.

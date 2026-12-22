@@ -2,6 +2,22 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "cac-loai-ruou-vang-thuong-thuc",
+"tieu_de": "Các loại rượu vang và cách thưởng thức: rót bao nhiêu, cầm ly thế nào, nhìn – ngửi – nhấp ra sao",
+"muc": "ruou-bia",
+"anh": "vang-bay-kieu.svg",
+"tom_tat": "Bảy kiểu vang từ sủi tăm tới vang ngọt, mỗi kiểu một nhiệt độ. Bốn bước thưởng thức: nhìn, ngửi, nhấp, ngẫm. Kèm cách ghép vang với mâm cơm Việt và giữ chai đã mở.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "an-tiec-chuan-hoang-gia",
+"tieu_de": "Ăn tiệc chuẩn hoàng gia: dao nĩa nào trước, ly nào của mình, và những phép lịch sự ở bàn tiệc cung điện",
+"muc": "nguyen-lieu",
+"anh": "ban-tiec-hoang-gia.svg",
+"tom_tat": "Bàn quốc yến ở cung điện Anh bày sáu ly mỗi khách mà vẫn có quy luật dễ nhớ. Dao nĩa từ ngoài vào trong, bánh mì bên trái, ly bên phải, chờ chủ tiệc rồi mới ăn.",
+"ngay": "2026-12-22"
+},
+{
 "slug": "nau-cho-nguoi-dang-hoa-tri",
 "tieu_de": "Nấu cho người thân đang hóa trị: ăn đủ, nấu chín, ăn ngay – và vì sao không cần kiêng đủ thứ",
 "muc": "an-toan",
