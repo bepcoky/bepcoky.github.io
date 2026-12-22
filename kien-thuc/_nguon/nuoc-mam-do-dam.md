@@ -59,7 +59,7 @@ Bác sĩ Trần Văn Phúc nhắc: muối **dưới 5 g mỗi người mỗi ng�
 
 Con số thay đổi theo từng loại, nhưng loại nào cũng rất mặn, kể cả loại “dịu”. Mấy cách nhà nào cũng làm được:
 
-- **Pha loãng nước chấm** với nước ấm, chanh hoặc giấm, tỏi, ớt. Vị chua, thơm, cay đỡ hộ vị mặn.
+- **Pha loãng nước chấm** với nước ấm, chanh hoặc giấm, tỏi, ớt. Vị chua, thơm, cay đỡ hộ vị mặn. Tỉ lệ cho từng món em ghi ở bài [Pha nước chấm theo từng món](pha-nuoc-cham-theo-mon.html).
 - **Chấm nhẹ một góc miếng**, đừng dìm cả miếng xuống bát mắm.
 - **Đừng nêm chồng:** đã có bột nêm, mì chính thì bớt nước mắm và muối. Ba thứ cùng góp natri.
 - **Nêm sau cùng, nếm rồi hẵng thêm.** Cho một phần lúc tắt bếp thì mùi thơm còn nhiều hơn, mà cần ít hơn.

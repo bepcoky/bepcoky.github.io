@@ -20,6 +20,13 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Pha nước chấm: nhớ 1 – 1 – 1 – 5 là xong", anh:["kien-thuc/nuoc-cham-ti-le.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/pha-nuoc-cham-theo-mon.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Nem rán giòn tan mà bát nước chấm mặn chát thì coi như công toi 😂
+
+Em gom tỉ lệ cho nem, bún chả, bánh xèo, cá hấp, ốc, vịt, thịt luộc, cá rán vào một bảng, đong bằng đúng một cái thìa. Có cả cách chữa cháy khi lỡ tay mặn, ngọt, chua, đắng.
+
+Bí quyết nhỏ: nếm cho vừa rồi mới cho tỏi ớt.`},
 {ngay:"2026-12-22", muc:"bep", tieuDe:"Nước mắm: đọc nhãn nửa phút, ngon cơm cả tháng", anh:["kien-thuc/nuoc-mam-doc-nhan.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/nuoc-mam-do-dam.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Chai nào cũng "cốt", cũng "nhĩ", cũng "thượng hạng". Chữ to ở mặt trước là để ngắm, chữ nhỏ ở mặt sau mới là để mua 😜
