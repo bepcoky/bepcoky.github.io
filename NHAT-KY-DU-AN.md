@@ -2,6 +2,17 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 22/12/2026 – Bài các loại rượu vang và bài ăn tiệc chuẩn hoàng gia
+
+**Yêu cầu (anh Dũng):** viết về các loại rượu vang, cách thưởng thức rượu vang và ăn tiệc đúng chuẩn hoàng gia.
+
+**Đã làm (nhánh `bai-ruou-vang-tiec-hoang-gia`):**
+- Bài mới `kien-thuc/cac-loai-ruou-vang-thuong-thuc` (Rượu – bia), nối tiếp bài `ruou-vang-nhap-mon` (thêm một câu dẫn ở bài cũ); hình `img/kien-thuc/vang-bay-kieu.svg`. Có cảnh báo WHO, không lái xe, khung Gieo Mầm.
+- Bài mới `kien-thuc/an-tiec-chuan-hoang-gia` (tạm xếp ở Nguyên liệu & món vì chưa có chuyên mục bàn tiệc); lấy nghi thức hoàng gia Anh làm chuẩn; hình `img/kien-thuc/ban-tiec-hoang-gia.svg`.
+- Hai tin nhật ký bếp 22/12 dẫn sang bài. `sw.js` 2026-12-22, `?v=20261222a` cho bai-viet.js, kien-thuc.js. Dựng lại kien-thuc.
+
+**Còn dở:** chờ anh Dũng duyệt. Danh sách "làm tiếp" bên dưới giữ nguyên.
+
 ## 07/12/2026 (khuya) – Làm nốt việc nhỏ (PR #7)
 
 - Vẽ lại ảnh chia sẻ `img/og/bepcoky.jpg` từ `_cong-cu/logo/og.html` (bỏ "Chuyện bếp · Hải Phòng", nay "Món nhà làm · Kiến thức bếp"); mọi trang và hai công cụ dựng trỏ `bepcoky.jpg?v=2` để Facebook/Zalo lấy ảnh mới.
