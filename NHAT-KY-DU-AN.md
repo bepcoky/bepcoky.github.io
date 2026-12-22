@@ -2,6 +2,18 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 22/12/2026 (tối) – Mở chuyên mục Pha chế & thi rượu, bảy bài
+
+**Yêu cầu (anh Dũng):** viết loạt bài về pha chế, phục vụ rượu, các cuộc thi: thể lệ, cách chấm, thí sinh làm gì, giám khảo làm gì; tách nhiều bài cho dễ đọc.
+
+**Đã làm (nhánh `bai-pha-che-thi-ruou`), chuyên mục mới `pha-che`, hiện cho mọi khách, đọc theo thứ tự:**
+1. `pha-che-cocktail-can-ban` 2. `phuc-vu-ruou-tai-ban` 3. `cac-cuoc-thi-pha-che-va-ruou` 4. `the-le-thi-pha-che` 5. `thi-phuc-vu-ruou-vang` 6. `thi-sinh-thi-ruou-can-lam-gi` 7. `giam-khao-thi-ruou`
+- Bảy hình SVG tự vẽ, một tin nhật ký bếp dẫn tới cả chuyên mục, link từ bài `cac-loai-ruou-vang-thuong-thuc`.
+- `_cong-cu/dung_kien_thuc.py`: thêm trường tùy chọn `thu_tu` để loạt bài xếp theo thứ tự đọc.
+- `sw.js` 2026-12-22e, `?v=20261222e` cho bai-viet.js, kien-thuc.js.
+
+**Lưu ý khi cập nhật:** thể lệ IBA đang dẫn là bản 2024 (đối chiếu vòng tuyển Bỉ 2026); quy tắc chấm rượu OIV là bản mới OIV-OENO 671A-2025 (vàng lớn 93, vàng 89, bạc 85, bỏ đồng), nhiều trang còn ghi mức cũ. Có thể lệ mới thì sửa bài 4 và 7.
+
 ## 22/12/2026 (tối) – Tự làm vang, bia, whisky; các loại bia; nấu ăn với rượu bia
 
 **Yêu cầu (anh Dũng):** viết tiếp bài về rượu và bia; thêm bài hướng dẫn tự làm rượu vang, bia, whisky cho người đam mê. Đăng luôn, không cần duyệt.
@@ -54,7 +66,7 @@ Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc cò
 
 Khi anh Dũng chỉ nói "làm tiếp", làm theo thứ tự dưới đây. Mỗi việc: nhánh riêng → PR → bài viết thì gộp luôn (anh Dũng cho phép 22/12/2026) → báo anh link bài.
 
-**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 35 bài (22/12/2026).
+**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 42 bài (22/12/2026).
 
 **Việc anh Dũng phải tự làm (nhắc anh đầu buổi sau):**
 1. Dán `_dem/worker.js` vào Worker `bep-dem` trên Cloudflare rồi bấm Deploy (các bước ở `_dem/HUONG-DAN.md`, mục "Nâng cấp 07/12/2026"). Chưa làm thì thanh đếm chỉ hiện nút tim, chia sẻ; số lượt xem chưa hiện. Container cloud không gọi được workers.dev: kiểm bằng trình duyệt trên máy anh.
