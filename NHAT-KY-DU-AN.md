@@ -2,6 +2,19 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 22/12/2026 (tối) – Tự làm vang, bia, whisky; các loại bia; nấu ăn với rượu bia
+
+**Yêu cầu (anh Dũng):** viết tiếp bài về rượu và bia; thêm bài hướng dẫn tự làm rượu vang, bia, whisky cho người đam mê. Đăng luôn, không cần duyệt.
+
+**Đã làm (nhánh `bai-tu-lam-ruou-bia`), chuyên mục Rượu – bia, hiện cho mọi khách:**
+- `tu-lam-ruou-vang`: mẻ 10 kg nho, bảng bù đường, lịch từng ngày, kê khai theo Điều 17 Luật 44/2019.
+- `tu-lam-bia`: mẻ 10 lít bằng cao mạch nha, giữ mát, nạp ga 6–7 g đường/lít, tránh nổ chai.
+- `tu-lam-whisky`: giải thích quy trình; **không hướng dẫn tự chưng cất** (cháy nổ, methanol), chỉ cách ủ gỗ sồi từ rượu có nhãn.
+- `cac-loai-bia`, `nau-an-voi-ruou-bia` (bảng cồn còn lại khi nấu; Bs. Phúc 0056, 0044).
+- Năm hình SVG tự vẽ cùng tên bài, năm tin nhật ký bếp, link trong `ruou-bia-mo-dau`. `sw.js` 2026-12-22d, `?v=20261222d` cho bai-viet.js, kien-thuc.js.
+
+**Lưu ý:** từ 01/7/2026 Nghị quyết 66.18/2026/NQ-CP bỏ thủ tục giấy phép kinh doanh rượu, áp dụng đến hết 28/02/2027; khi hết hạn thì xem lại câu về giấy phép ở bài whisky. **Gợi ý bài kế tiếp:** sáu vùng whisky Scotland, đọc nhãn rượu vang, rượu ngâm an toàn.
+
 ## 22/12/2026 (chiều) – Bài pha nước chấm theo từng món
 
 **Đã làm (nhánh `bai-pha-nuoc-cham`):** `kien-thuc/pha-nuoc-cham-theo-mon` (Nước mắm): bảng tỉ lệ 7 nhóm món kèm lượng muối ước tính, 5 bước pha, mắm tôm, chữa cháy khi lỡ tay, an toàn. Hình `nuoc-cham-ti-le.svg`, tin nhật ký bếp, link qua lại với bài độ đạm. `sw.js` 2026-12-22c, `?v=20261222c`. Bài hiện cho mọi khách.
@@ -41,7 +54,7 @@ Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc cò
 
 Khi anh Dũng chỉ nói "làm tiếp", làm theo thứ tự dưới đây. Mỗi việc: nhánh riêng → PR → bài viết thì gộp luôn (anh Dũng cho phép 22/12/2026) → báo anh link bài.
 
-**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 30 bài (22/12/2026).
+**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 35 bài (22/12/2026).
 
 **Việc anh Dũng phải tự làm (nhắc anh đầu buổi sau):**
 1. Dán `_dem/worker.js` vào Worker `bep-dem` trên Cloudflare rồi bấm Deploy (các bước ở `_dem/HUONG-DAN.md`, mục "Nâng cấp 07/12/2026"). Chưa làm thì thanh đếm chỉ hiện nút tim, chia sẻ; số lượt xem chưa hiện. Container cloud không gọi được workers.dev: kiểm bằng trình duyệt trên máy anh.

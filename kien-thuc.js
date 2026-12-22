@@ -2,6 +2,30 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "tu-lam-whisky",
+"tieu_de": "Tự làm whisky tại nhà: khâu nào làm được, khâu nào đừng làm",
+"muc": "ruou-bia",
+"anh": "tu-lam-whisky.svg",
+"tom_tat": "Whisky khác vang và bia ở khâu chưng cất, khâu dễ cháy nổ và dễ ngộ độc nhất. Bài này nói rõ vì sao em không hướng dẫn tự chưng cất, và chỉ cách làm phần hay nhất tại nhà là ủ rượu có nguồn gốc với gỗ sồi.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "tu-lam-ruou-vang",
+"tieu_de": "Tự làm rượu vang nho tại nhà: từ 10 kg nho đến 6 chai vang, từng bước một",
+"muc": "ruou-bia",
+"anh": "tu-lam-ruou-vang.svg",
+"tom_tat": "Vang nho nhà làm cần nho lành, men vang, một cái tỷ trọng kế và sự kiên nhẫn. Có bảng tính đường, lịch từng ngày, cách biết men đã nghỉ hẳn để chai không nổ, và quy định kê khai khi tự làm rượu.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "tu-lam-bia",
+"tieu_de": "Tự nấu bia tại nhà: mẻ 10 lít đầu tiên cho người mới",
+"muc": "ruou-bia",
+"anh": "tu-lam-bia.svg",
+"tom_tat": "Công thức bia pale ale 10 lít nấu bằng cao mạch nha: một buổi nấu, hai tuần lên men, hai tuần trong chai. Kèm cách giữ mát khi trời nóng, lượng đường nạp ga và cách tránh nổ chai.",
+"ngay": "2026-12-22"
+},
+{
 "slug": "que-va-hoi",
 "tieu_de": "Quế và hồi: chọn thế nào, dùng bao nhiêu, và hai điều cần cẩn thận",
 "muc": "gia-vi",
@@ -26,6 +50,14 @@ window.KIEN_THUC = [
 "ngay": "2026-12-22"
 },
 {
+"slug": "nau-an-voi-ruou-bia",
+"tieu_de": "Nấu ăn với rượu và bia: món nào hợp, cho lúc nào, và cồn có bay hết không",
+"muc": "ruou-bia",
+"anh": "nau-an-voi-ruou-bia.svg",
+"tom_tat": "Cồn không bay hết như nhiều người nghĩ: đun nhỏ lửa 15 phút vẫn còn khoảng 40%, hai tiếng rưỡi mới còn 5%. Kèm cách dùng rượu trắng, rượu vang, bia trong món nhà và món nào nên tránh cho trẻ em, bà bầu.",
+"ngay": "2026-12-22"
+},
+{
 "slug": "mo-lon-hay-dau-an",
 "tieu_de": "Mỡ lợn hay dầu ăn: món nào dùng loại nào, dùng bao nhiêu",
 "muc": "nguyen-lieu",
@@ -39,6 +71,14 @@ window.KIEN_THUC = [
 "muc": "ruou-bia",
 "anh": "vang-bay-kieu.svg",
 "tom_tat": "Bảy kiểu vang từ sủi tăm tới vang ngọt, mỗi kiểu một nhiệt độ. Bốn bước thưởng thức: nhìn, ngửi, nhấp, ngẫm. Kèm cách ghép vang với mâm cơm Việt và giữ chai đã mở.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "cac-loai-bia",
+"tieu_de": "Các loại bia: lager, ale, IPA, stout khác nhau thế nào, rót sao cho đẹp, ăn với món gì",
+"muc": "ruou-bia",
+"anh": "cac-loai-bia.svg",
+"tom_tat": "Bia chia hai nhà lớn là lager và ale. Bảng sáu kiểu bia hay gặp với độ cồn và nhiệt độ rót, cách rót cho có bọt, ghép bia với món Việt và cách giữ bia khỏi hôi.",
 "ngay": "2026-12-22"
 },
 {
