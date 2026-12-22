@@ -20,6 +20,21 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Nước mắm: đọc nhãn nửa phút, ngon cơm cả tháng", anh:["kien-thuc/nuoc-mam-doc-nhan.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/nuoc-mam-do-dam.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Chai nào cũng "cốt", cũng "nhĩ", cũng "thượng hạng". Chữ to ở mặt trước là để ngắm, chữ nhỏ ở mặt sau mới là để mua 😜
+
+Em viết một bài: độ đạm là gì, "nước mắm nguyên chất" khác "nước mắm" ở chỗ nào, bốn dòng cần đọc trên nhãn, và nêm thế nào cho ngon mà bớt mặn. Một thìa canh nước mắm đã có khoảng 3,6 g muối đấy các bác.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Quế và hồi: bé tí mà nức cả nồi phở", anh:["kien-thuc/que-hoi-phan-biet.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/que-va-hoi.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Thả đúng tay thì nức mũi, quá tay thì nồi phở thành nồi thuốc bắc 😂
+
+Bài này em kể cách chọn quế, chọn hồi, rang và cất sao cho giữ mùi. Có hai điều cần cẩn thận: đừng ăn nhiều bột quế mỗi ngày, và đừng pha trà hồi cho trẻ nhỏ.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Mỡ lợn hay dầu ăn? Món nào loại nấy", anh:["kien-thuc/mo-lon-dau-an.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/mo-lon-hay-dau-an.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Không có loại dầu mỡ nào hoàn hảo, chỉ có dùng đúng chỗ hay sai chỗ. Dầu để nấu hằng ngày, mỡ lợn để dành cho mỡ hành, tóp mỡ và món cần thơm.
+
+Trong bài có bảng so tám loại dầu mỡ, cách rán mỡ cho trắng, lượng dùng mỗi ngày và năm điều đừng làm với chảo dầu.`},
 {ngay:"2026-12-22", muc:"bep", tieuDe:"Ăn tiệc chuẩn hoàng gia: dao nĩa nào trước, ly nào của mình?", anh:["kien-thuc/ban-tiec-hoang-gia.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/an-tiec-chuan-hoang-gia.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Nhìn ảnh quốc yến ai cũng hoa mắt: dao nĩa một hàng, mỗi khách sáu cái ly. Vậy mà gom lại chỉ cần ba câu: dao nĩa dùng từ ngoài vào trong, bánh mì bên trái, ly bên phải.
