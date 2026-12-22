@@ -1,5 +1,5 @@
 /* Tự sinh bởi _cong-cu/dung_kien_thuc.py – đừng sửa tay, sửa bài trong kien-thuc/_nguon/ rồi chạy lại. */
-window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
+window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
 "slug": "tu-lam-whisky",
@@ -26,6 +26,30 @@ window.KIEN_THUC = [
 "ngay": "2026-12-22"
 },
 {
+"slug": "thi-sinh-thi-ruou-can-lam-gi",
+"tieu_de": "Đi thi pha chế, phục vụ rượu: thí sinh cần chuẩn bị gì, từ tám tuần trước đến lúc bước xuống sân khấu",
+"muc": "pha-che",
+"anh": "thi-sinh-lich-tap.svg",
+"tom_tat": "Đọc thể lệ như đọc hợp đồng, tập bấm giờ, quay phim lại, nhờ người chấm thử. Kèm lịch tám tuần, danh sách đồ mang theo và cách xử lý khi lỡ tay.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "thi-phuc-vu-ruou-vang",
+"tieu_de": "Thi phục vụ rượu vang (sommelier): thi viết, nếm mù, rót rượu trước khán giả và cách chọn người thắng",
+"muc": "pha-che",
+"anh": "thi-sommelier-vong.svg",
+"tom_tat": "Cuộc thi dựng lại một ca làm ở nhà hàng: hiểu rượu, nếm mù, mở chai, ghép món, sửa danh sách rượu sai. Giải thế giới bắt thi bằng ngoại ngữ, chung kết chỉ tính điểm chung kết.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "the-le-thi-pha-che",
+"tieu_de": "Thi pha chế cocktail: thể lệ, thời gian và cách chấm điểm, đọc một lần là theo dõi được cả cuộc thi",
+"muc": "pha-che",
+"anh": "the-le-pha-che-thoi-gian.svg",
+"tom_tat": "Bảy phút pha năm ly giống hệt nhau, công thức tối đa sáu nguyên liệu và 7 cl rượu. Điểm vị nặng nhất, điểm kỹ thuật thì bị trừ dần theo từng lỗi.",
+"ngay": "2026-12-22"
+},
+{
 "slug": "que-va-hoi",
 "tieu_de": "Quế và hồi: chọn thế nào, dùng bao nhiêu, và hai điều cần cẩn thận",
 "muc": "gia-vi",
@@ -34,11 +58,27 @@ window.KIEN_THUC = [
 "ngay": "2026-12-22"
 },
 {
+"slug": "phuc-vu-ruou-tai-ban",
+"tieu_de": "Phục vụ rượu tại bàn: trình chai, mở nút, rót cho ai trước, và cách từ chối rót thêm cho khéo",
+"muc": "pha-che",
+"anh": "phuc-vu-thu-tu-rot.svg",
+"tom_tat": "Trình chai cho chủ tiệc, mở thật khẽ, mời nếm khoảng 50 ml rồi rót theo chiều kim đồng hồ, chủ tiệc sau cùng. Đây cũng là bài thi thực hành của người phục vụ rượu.",
+"ngay": "2026-12-22"
+},
+{
 "slug": "pha-nuoc-cham-theo-mon",
 "tieu_de": "Pha nước chấm theo từng món: nem, bánh xèo, cá, ốc, vịt, thịt luộc – nhớ mấy con số là xong",
 "muc": "nuoc-mam",
 "anh": "nuoc-cham-ti-le.svg",
 "tom_tat": "Bát nước chấm nào cũng có bốn phần: mặn, ngọt, chua, nước. Nem, bún chả là 1 – 1 – 1 – 5; cá hấp, ốc luộc là 1 – 1 – 1 – 3. Tỏi ớt cho sau cùng, pha vừa đủ bữa.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "pha-che-cocktail-can-ban",
+"tieu_de": "Pha chế cocktail căn bản: khi nào lắc, khi nào khuấy, và ba công thức để hiểu cả trăm món",
+"muc": "pha-che",
+"anh": "pha-che-bon-cach.svg",
+"tom_tat": "Có nước chanh, sữa, trứng thì lắc; toàn rượu trong thì khuấy. Đong bằng ly đong, đá phải ráo nước, và nhớ rằng một ly cocktail thường có tới một hai đơn vị cồn.",
 "ngay": "2026-12-22"
 },
 {
@@ -66,6 +106,14 @@ window.KIEN_THUC = [
 "ngay": "2026-12-22"
 },
 {
+"slug": "giam-khao-thi-ruou",
+"tieu_de": "Làm giám khảo thi pha chế, thi rượu: chuẩn bị gì, chấm thế nào cho công bằng, và phiếu 100 điểm đọc ra sao",
+"muc": "pha-che",
+"anh": "giam-khao-phieu-100.svg",
+"tom_tat": "Không nước hoa, không quen thân, không bàn điểm trước khi chốt phiếu. Nhấp rồi nhổ, chấm theo phiếu chứ không theo sở thích. Kèm phiếu 100 điểm của OIV và cách tính điểm.",
+"ngay": "2026-12-22"
+},
+{
 "slug": "cac-loai-ruou-vang-thuong-thuc",
 "tieu_de": "Các loại rượu vang và cách thưởng thức: rót bao nhiêu, cầm ly thế nào, nhìn – ngửi – nhấp ra sao",
 "muc": "ruou-bia",
@@ -79,6 +127,14 @@ window.KIEN_THUC = [
 "muc": "ruou-bia",
 "anh": "cac-loai-bia.svg",
 "tom_tat": "Bia chia hai nhà lớn là lager và ale. Bảng sáu kiểu bia hay gặp với độ cồn và nhiệt độ rót, cách rót cho có bọt, ghép bia với món Việt và cách giữ bia khỏi hôi.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "cac-cuoc-thi-pha-che-va-ruou",
+"tieu_de": "Các cuộc thi về pha chế và rượu: thi pha, thi phục vụ, thi rượu khác nhau thế nào?",
+"muc": "pha-che",
+"anh": "ba-loai-cuoc-thi.svg",
+"tom_tat": "Có ba loại hay bị gọi lẫn: thi pha chế chấm bartender, thi phục vụ rượu vang chấm sommelier, còn thi rượu thì chấm chính cái chai. Kèm các giải lớn năm 2026 và dấu ấn Việt Nam.",
 "ngay": "2026-12-22"
 },
 {

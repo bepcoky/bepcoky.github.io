@@ -87,7 +87,7 @@ Không nhớ hết thì giữ một câu: **món nhẹ đi vang nhẹ, món đ�
 - Đừng uống lúc đói. Ăn trước, uống nước lọc xen kẽ.
 - Chỉ mua chai có nhãn, rõ nguồn gốc. Lý do em kể ở bài [Rượu không nhãn và methanol](ruou-methanol.html).
 
-Biết cầm ly rồi, mời các bác sang bài [Ăn tiệc chuẩn hoàng gia](an-tiec-chuan-hoang-gia.html) để ngồi vào bàn tiệc cho tự tin.
+Biết cầm ly rồi, mời các bác sang bài [Ăn tiệc chuẩn hoàng gia](an-tiec-chuan-hoang-gia.html) để ngồi vào bàn tiệc cho tự tin, hoặc bài [Phục vụ rượu tại bàn](phuc-vu-ruou-tai-ban.html) nếu hôm nay mình là người rót.
 
 <div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Chuyện ăn uống, lối sống và sức khỏe, mời các bác sang trang <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> đọc thêm nhé.</p></div>
 

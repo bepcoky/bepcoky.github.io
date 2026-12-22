@@ -20,6 +20,13 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Pha chế và thi rượu: bảy bài, đọc xong xem thi như giám khảo", anh:["kien-thuc/ba-loai-cuoc-thi.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/#pha-che", chu:"📖 Xem cả chuyên mục"},
+noiDung:`Nghe "thi rượu" cứ tưởng thi xem ai uống khỏe. Không phải đâu ạ, thi nghề thì càng tỉnh càng dễ thắng 😂
+
+Em mở chuyên mục mới, chia bảy bài ngắn cho dễ đọc: pha chế căn bản, phục vụ rượu tại bàn, các cuộc thi, thể lệ thi pha chế, thi phục vụ rượu vang, việc của thí sinh và việc của giám khảo.
+
+Đọc để hiểu nghề, để xem thi cho hay. Còn đã uống thì không lái xe, câu này em nhắc hoài không chán.`},
 {ngay:"2026-12-22", muc:"bep", tieuDe:"Tự làm rượu vang: 10 kg nho, 6 chai và rất nhiều kiên nhẫn", anh:["kien-thuc/tu-lam-ruou-vang.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/tu-lam-ruou-vang.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Hũ nho xếp đường thì nhiều nhà làm rồi. Còn vang đúng nghĩa thì phải đo đường, giữ men, gạn cặn, rồi… ngồi chờ 😂
