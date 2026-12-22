@@ -20,6 +20,31 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Tự làm rượu vang: 10 kg nho, 6 chai và rất nhiều kiên nhẫn", anh:["kien-thuc/tu-lam-ruou-vang.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/tu-lam-ruou-vang.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Hũ nho xếp đường thì nhiều nhà làm rồi. Còn vang đúng nghĩa thì phải đo đường, giữ men, gạn cặn, rồi… ngồi chờ 😂
+
+Em viết từng bước cho mẻ 10 kg nho đỏ, có bảng bù đường và lịch từng ngày. Nhớ một câu: đang lên men thì đừng bao giờ đậy kín.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Tự nấu bia tại nhà: mẻ 10 lít đầu tiên", anh:["kien-thuc/tu-lam-bia.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/tu-lam-bia.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Bia có bốn thứ: nước, mạch nha, hoa bia, men. Mình chỉ là người dọn chỗ, men mới là thợ chính 😜
+
+Bài có công thức 10 lít cho người mới, cách giữ mát khi trời nóng và cách cân đường để chai khỏi thành pháo.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Tự làm whisky: khâu nào làm được, khâu nào đừng", anh:["kien-thuc/tu-lam-whisky.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/tu-lam-whisky.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Ai mê whisky đọc bài này trước khi mua nồi nhé. Em nói thẳng vì sao không nên tự chưng cất ở nhà, và mẹo "bỏ chén rượu đầu là hết methanol" sai ở đâu.
+
+Phần vui nhất thì vẫn làm được: một hũ thủy tinh, 3 g gỗ sồi, một lít rượu có nhãn, mỗi tuần nếm vài giọt.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Lager, ale, IPA, stout: đứng trước tủ bia hết bối rối", anh:["kien-thuc/cac-loai-bia.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/cac-loai-bia.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Bia đen không mạnh hơn bia vàng đâu các bác, phải nhìn số độ cồn 😜
+
+Em gom sáu kiểu bia hay gặp vào một bảng: vị ra sao, rót lạnh bao nhiêu, ăn với món Việt nào. Đã uống một lon thì cũng không lái xe nhé.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Đun lên là bay hết cồn? Chưa đâu ạ", anh:["kien-thuc/nau-an-voi-ruou-bia.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/nau-an-voi-ruou-bia.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Đun nhỏ lửa 15 phút, cồn vẫn còn khoảng 40%. Hầm hai tiếng rưỡi mới còn khoảng 5%.
+
+Bài này em chỉ cách dùng rượu trắng, rượu vang, bia trong bếp cho đúng việc, kèm bảng thay thế khi nhà có trẻ nhỏ, bà bầu, người kiêng rượu.`},
 {ngay:"2026-12-22", muc:"bep", tieuDe:"Pha nước chấm: nhớ 1 – 1 – 1 – 5 là xong", anh:["kien-thuc/nuoc-cham-ti-le.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/pha-nuoc-cham-theo-mon.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Nem rán giòn tan mà bát nước chấm mặn chát thì coi như công toi 😂
