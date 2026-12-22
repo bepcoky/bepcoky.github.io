@@ -2,6 +2,20 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 22/12/2026 (chiều) – Mở chuyên mục Nước mắm, Gia vị; bài mỡ lợn hay dầu ăn
+
+**Quyết định mới (anh Dũng):** bài viết xong thì đăng lên trang thật luôn, không cần gửi duyệt trước.
+
+**Đã làm (nhánh `bai-nuoc-mam-gia-vi`):**
+- `kien-thuc/nuoc-mam-do-dam` (mở chuyên mục Nước mắm): độ đạm, nguyên chất – pha chế theo TCVN 5107:2018, đọc nhãn, nêm bớt mặn, cất, histamin. Bs. Phúc 0032, 0029.
+- `kien-thuc/que-va-hoi` (mở chuyên mục Gia vị): quế cassia – Ceylon, coumarin (BfR), hồi độc, không pha trà hồi cho trẻ nhỏ.
+- `kien-thuc/mo-lon-hay-dau-an` (Nguyên liệu & món): Bs. Phúc 0046, 0071, 0032, đặt cạnh sổ đính chính và khuyến nghị AHA (dầu là chính, mỡ vừa phải).
+- Ba hình SVG tự vẽ, ba tin nhật ký bếp 22/12. Lời giới thiệu hai chuyên mục bỏ chữ "Sắp có"; trang chủ cũng vậy.
+- `_cong-cu/dung_kien_thuc.py` bật bảng Markdown (`tables`, khung `.bang` cuộn ngang trên điện thoại); nhờ đó bảng ở bài `whisky-la-gi` trước đây hiện thành dấu gạch đứng nay đã đúng.
+- `sw.js` 2026-12-22b, `?v=20261222b` cho bai-viet.js, kien-thuc.js.
+
+**Nơi hiện:** cả ba bài hiện cho mọi khách (trang không còn chia chế độ).
+
 ## 22/12/2026 – Bài các loại rượu vang và bài ăn tiệc chuẩn hoàng gia
 
 **Yêu cầu (anh Dũng):** viết về các loại rượu vang, cách thưởng thức rượu vang và ăn tiệc đúng chuẩn hoàng gia.
@@ -11,7 +25,7 @@ Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc cò
 - Bài mới `kien-thuc/an-tiec-chuan-hoang-gia` (tạm xếp ở Nguyên liệu & món vì chưa có chuyên mục bàn tiệc); lấy nghi thức hoàng gia Anh làm chuẩn; hình `img/kien-thuc/ban-tiec-hoang-gia.svg`.
 - Hai tin nhật ký bếp 22/12 dẫn sang bài. `sw.js` 2026-12-22, `?v=20261222a` cho bai-viet.js, kien-thuc.js. Dựng lại kien-thuc.
 
-**Còn dở:** chờ anh Dũng duyệt. Danh sách "làm tiếp" bên dưới giữ nguyên.
+**Đã lên trang thật** (PR #13).
 
 ## 07/12/2026 (khuya) – Làm nốt việc nhỏ (PR #7)
 
@@ -19,21 +33,19 @@ Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc cò
 - Khung `.gieo-mam` cho 2 bài Làm đẹp (`lam-dep/da-co-may-lop.html`, `vet-nam-va-lot-mat.html`, CSS ở `lam-dep/style.css`), trỏ gieomamsuckhoe.com.
 - Kiểm các nhánh cũ: không còn nhánh nào có việc chưa gộp (bai-kiem-chung, tach-noi-dung-ca-nhan đã có trên main). `sw.js` 2026-12-07e.
 
-## ▶ BÀN GIAO – "LÀM TIẾP" (cập nhật 07/12/2026, cuối buổi)
+## ▶ BÀN GIAO – "LÀM TIẾP" (cập nhật 22/12/2026)
 
-Khi anh Dũng chỉ nói "làm tiếp", làm theo thứ tự dưới đây. Mỗi việc: nhánh riêng → PR → báo anh duyệt.
+Khi anh Dũng chỉ nói "làm tiếp", làm theo thứ tự dưới đây. Mỗi việc: nhánh riêng → PR → bài viết thì gộp luôn (anh Dũng cho phép 22/12/2026) → báo anh link bài.
 
-**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 21 bài.
+**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 29 bài (22/12/2026).
 
 **Việc anh Dũng phải tự làm (nhắc anh đầu buổi sau):**
 1. Dán `_dem/worker.js` vào Worker `bep-dem` trên Cloudflare rồi bấm Deploy (các bước ở `_dem/HUONG-DAN.md`, mục "Nâng cấp 07/12/2026"). Chưa làm thì thanh đếm chỉ hiện nút tim, chia sẻ; số lượt xem chưa hiện. Container cloud không gọi được workers.dev: kiểm bằng trình duyệt trên máy anh.
 2. Khi có video YouTube: báo để thêm lại lịch/video vào `youtube/index.html` (đang ghi "Video đầu tiên đang được chuẩn bị").
 
 **Việc Claude làm tiếp (theo thứ tự):**
-1. **Viết bài mở chuyên mục "Nước mắm"** (đang "Sắp có" trong kho kiến thức): độ đạm là gì, mắm truyền thống và mắm công nghiệp, đọc nhãn, chọn và cất nước mắm, muối ẩn trong nước mắm (Bs. Phúc: muối < 5 g/ngày, tính cả nước mắm – số 0032). Có khung trỏ Gieo Mầm (vì dùng Bs. Phúc). Kèm hình SVG tự vẽ và tin nhật ký dẫn sang.
-2. **Bài "Mỡ lợn hay dầu ăn: dùng thế nào cho khôn"** (chuyên mục Nguyên liệu & món), dựa Bs. Phúc số 0046, 0071 (đối chiếu sổ đính chính trong bộ tri thức), khung trỏ Gieo Mầm.
-3. **Bài mở chuyên mục "Gia vị": quế và hồi** (khớp chuỗi YouTube "Bí mật của Quế & Hồi" sau này): phân biệt, chọn, cất, lưu ý an toàn (quế cassia và coumarin).
-4. Việc nhỏ còn lại: Worker `ngung_don` (Bếp nghỉ thì ngừng nhận đơn hẳn) – chỉ làm nếu anh còn muốn, cần anh deploy lại Worker `bep-trang-thai`. (Khung Gieo Mầm cho 2 bài Làm đẹp và ảnh chia sẻ mới đã xong 07/12, PR #7.)
+1. (Đã xong 22/12: Nước mắm, Mỡ lợn hay dầu ăn, Quế và hồi.) **Gợi ý bài kế tiếp:** pha nước chấm theo món (Nước mắm); hạt tiêu, thảo quả (Gia vị); bột ngọt, hạt nêm và muối ẩn (Gia vị, Bs. Phúc 0029).
+2. Việc nhỏ còn lại: Worker `ngung_don` (Bếp nghỉ thì ngừng nhận đơn hẳn) – chỉ làm nếu anh còn muốn, cần anh deploy lại Worker `bep-trang-thai`. (Khung Gieo Mầm cho 2 bài Làm đẹp và ảnh chia sẻ mới đã xong 07/12, PR #7.)
 
 **Quy tắc viết bài đang áp dụng:** khung tóm tắt 3 dòng – cách làm – lưu ý an toàn – nguồn; giọng `giong-van.md` (chu đáo, độc lập, tự tin, hài hước nhẹ; không chồng con, không "con sen/ông chủ"); không affiliate; bài dựa Bs. Phúc hoặc về sức khỏe có khung `.gieo-mam` (mục 8 `giong-van.md`); tra Bs. Phúc ở `/mnt/project-files/knowledge/` (rg từ khóa, đừng đọc cả tệp) và sổ đính chính; viết bài bằng `kien-thuc/_nguon/<slug>.md` rồi chạy `python3 _cong-cu/dung_kien_thuc.py` (tự gắn thanh 👁 ♥ chia sẻ); tăng `PHIEN_BAN` trong `sw.js` và `?v=` của tệp js đã đổi.
 

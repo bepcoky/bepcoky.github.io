@@ -2,6 +2,30 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "que-va-hoi",
+"tieu_de": "Quế và hồi: chọn thế nào, dùng bao nhiêu, và hai điều cần cẩn thận",
+"muc": "gia-vi",
+"anh": "que-hoi-phan-biet.svg",
+"tom_tat": "Quế Việt Nam thuộc nhóm cassia, thơm mạnh nhưng nhiều coumarin, nên đừng ăn bột quế nhiều mỗi ngày. Hồi mua chỗ rõ nguồn gốc, không hái hồi rừng, không pha trà hồi cho trẻ nhỏ.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "nuoc-mam-do-dam",
+"tieu_de": "Nước mắm: độ đạm là gì, đọc nhãn thế nào, chấm bao nhiêu thì vừa",
+"muc": "nuoc-mam",
+"anh": "nuoc-mam-doc-nhan.svg",
+"tom_tat": "Độ đạm là số gam nitơ trong một lít nước mắm. Nhãn ghi “nước mắm nguyên chất” thì chỉ có cá và muối. Một thìa canh nước mắm đã có khoảng 3,6 g muối, hơn hai phần ba mức cả ngày.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "mo-lon-hay-dau-an",
+"tieu_de": "Mỡ lợn hay dầu ăn: món nào dùng loại nào, dùng bao nhiêu",
+"muc": "nguyen-lieu",
+"anh": "mo-lon-dau-an.svg",
+"tom_tat": "Không có loại chất béo hoàn hảo. Dầu thực vật dùng hằng ngày, mỡ lợn dùng vừa phải cho món cần thơm; đừng để dầu bốc khói và đừng chiên đi chiên lại.",
+"ngay": "2026-12-22"
+},
+{
 "slug": "cac-loai-ruou-vang-thuong-thuc",
 "tieu_de": "Các loại rượu vang và cách thưởng thức: rót bao nhiêu, cầm ly thế nào, nhìn – ngửi – nhấp ra sao",
 "muc": "ruou-bia",

@@ -22,8 +22,8 @@ MUC = [  # khóa, tên, biểu tượng, lời giới thiệu
     ('an-toan', 'An toàn thực phẩm', '🛡️', 'Những điều nhà mình nên biết để ăn ngon mà vẫn yên tâm.'),
     ('nguyen-lieu', 'Nguyên liệu & món', '🥬', 'Vì sao các cụ nấu thế – nhìn bằng con mắt bếp nhà.'),
     ('ruou-bia', 'Rượu – bia', '🍶', 'Em không thích rượu bia, nhưng tìm hiểu để biết mà giới thiệu cho các bác. Uống để thưởng thức chứ đừng để say, đã uống rượu bia thì không lái xe. Tìm hiểu sâu hơn ở ứng dụng Thưởng thức rượu bia (đang phát triển, sắp mở tại ruoubia.bepcoky.com).'),
-    ('nuoc-mam', 'Nước mắm', '🐟', 'Sắp có: độ đạm, mắm truyền thống – mắm công nghiệp, cách chọn.'),
-    ('gia-vi', 'Gia vị', '🌶️', 'Sắp có: tiêu, hồi, quế, thảo quả… mua ở đâu, cất thế nào.'),
+    ('nuoc-mam', 'Nước mắm', '🐟', 'Độ đạm, mắm nguyên chất – mắm pha chế, cách đọc nhãn và nêm cho vừa.'),
+    ('gia-vi', 'Gia vị', '🌶️', 'Quế, hồi… chọn thế nào, dùng bao nhiêu, cất ra sao cho giữ mùi. Tiêu, thảo quả em viết tiếp.'),
 ]
 TEN = {k: t for k, t, _, _ in MUC}
 NFC = lambda s: unicodedata.normalize('NFC', s)
@@ -102,7 +102,8 @@ def dung():
     bai = sorted((doc(p) for p in glob.glob(os.path.join(GOC, 'kien-thuc', '_nguon', '*.md'))),
                  key=lambda b: (b['ngay'], b['slug']), reverse=True)
     for b in bai:
-        than = markdown.markdown(b['than'], extensions=['sane_lists'])
+        than = markdown.markdown(b['than'], extensions=['sane_lists', 'tables'])
+        than = than.replace('<table>', '<div class="bang"><table>').replace('</table>', '</table></div>')
         than = than.replace('<p>{{mua}}</p>', '')
         # chèn ảnh thứ hai sau đoạn mở đầu
         if b.get('anh2'):
