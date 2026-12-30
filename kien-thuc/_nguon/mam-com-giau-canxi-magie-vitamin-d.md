@@ -6,7 +6,7 @@ anh: mam-com-giau-canxi-magie-vitamin-d.svg
 chu_thich_anh: Bốn ô của mâm cơm: canxi, magie, vitamin D và những thứ nên bớt (hình em tự vẽ)
 tom_tat: Cá nhỏ ăn cả xương, đậu phụ, sữa chua lo phần canxi; rau lá, đậu, hạt, gạo lứt lo phần magie; cá béo, trứng và chút nắng lo vitamin D. Kèm bảng số liệu, ba mâm mẫu và mẹo nấu để không hao.
 ngay: 2026-12-30
-tham_khao: NIH Office of Dietary Supplements – Calcium, Magnesium, Vitamin D Fact Sheet; chương trình của Bs. Trần Văn Phúc, buổi 79 (tam giác vàng canxi – magie – vitamin D), buổi 88 (canxi) và buổi 97 (nước hầm xương).
+tham_khao: NIH Office of Dietary Supplements – Calcium, Magnesium, Vitamin D Fact Sheet; chương trình của Bs. Trần Văn Phúc, buổi 79 (tam giác vàng canxi – magie – vitamin D), buổi 88 (canxi), buổi 97 (nước hầm xương) và buổi 139 (vì sao bữa ăn nay thiếu magie).
 ---
 **Tóm tắt 3 dòng**
 
@@ -38,7 +38,7 @@ Vitamin D thì ít món có: 85 g cá hồi khoảng 400–600 IU, một quả t
 1. **Cá nhỏ kho thật nhừ.** Cá nục con, cá trích, cá cơm kho riềng, kho nồi áp suất cho mềm xương rồi ăn cả xương. Đây là món rẻ mà giàu canxi. Trẻ nhỏ và người già thì gỡ kỹ, xương nào còn cứng phải bỏ.
 2. **Chọn đậu phụ đông bằng thạch cao** (canxi sulfat). Đậu đông bằng nước chua hay đường nho thì ít canxi hơn. Hỏi người bán một câu là biết.
 3. **Rau nhiều oxalat thì chần sơ** rồi mới nấu: rau dền, rau chân vịt, mồng tơi. Canxi trong mấy loại này vào người ít, nên lấy canxi từ rau cải, cải thìa, cải xoăn tốt hơn.
-4. **Trộn một phần đậu hoặc gạo lứt vào nồi cơm.** Xay xát trắng làm mất phần lớn magie. Mới đầu trộn một phần ba cho dễ ăn, đậu nhớ ngâm trước.
+4. **Trộn một phần đậu hoặc gạo lứt vào nồi cơm.** Xay xát trắng làm mất phần lớn magie. Mới đầu trộn một phần ba cho dễ ăn, đậu nhớ ngâm trước. Bs. Phúc còn nhắc gạo, rau bây giờ giống ngắn ngày, nghèo magie hơn thời các cụ (buổi 139). Nên mâm cơm lo phần nền, ai cần thêm viên thì xem bài ở cuối trang ạ.
 5. **Rắc muối vừng, hạt bí** lên cơm, lên salad. Nhạt tay muối thôi, vì ăn mặn làm mất thêm canxi qua nước tiểu.
 6. **Cá béo thì hấp, kho, áp chảo** với chút dầu. Vitamin D tan trong chất béo nên bữa có cá, có trứng, có dầu là hợp nhau.
 
